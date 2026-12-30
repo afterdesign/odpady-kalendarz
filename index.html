@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>odpady-kalendarz | Rafał Malinowski</title>
+    <meta name="description" content="Terminy odbioru odpadów w gminie Dobra (Szczecińska) jako kalendarze ICS do Home Assistant." />
+    <meta property="og:title" content="odpady-kalendarz" />
+    <meta property="og:description" content="Terminy odbioru odpadów w gminie Dobra (Szczecińska) w Home Assistant." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://malinowski.dev/odpady-kalendarz/" />
+    <meta property="og:locale" content="pl_PL" />
+    <link rel="canonical" href="https://malinowski.dev/odpady-kalendarz/" />
+    <link rel="icon" href="/icons/favicon.svg" type="image/svg+xml" />
+    <!-- Styl i skrypt są wspólne dla stron projektów, z repo afterdesign.github.io (static/project). -->
+    <link rel="stylesheet" href="/project/style.css" />
+    <script src="/project/page.js"></script>
+    <style>
+      [hidden] { display: none !important; }
+      .search { position: relative; }
+      label { display: block; margin-bottom: .3rem; font-weight: 600; color: var(--strong); }
+      input, select { max-width: 100%; padding: .6rem .8rem; font: 15px/1.5 var(--mono); color: var(--strong); background: var(--surface); border: 1px solid var(--line); border-radius: 5px; }
+      input { width: 100%; font-size: 16px; }
+      #results { position: absolute; z-index: 1; inset-inline: 0; max-height: 20rem; margin: .3rem 0 0; padding: .3rem; overflow-y: auto; list-style: none; background: var(--bg); border: 1px solid var(--line); border-radius: 5px; box-shadow: 0 8px 24px #0003; }
+      #results li { margin: 0; padding: .35rem .6rem; border-radius: 3px; color: var(--strong); cursor: pointer; }
+      #results li span { color: var(--muted); }
+      #results li[aria-selected="true"] { background: var(--surface); box-shadow: inset 3px 0 var(--accent); }
+      #status { min-height: 1.5em; margin: .4rem 0 0; font: 13px/1.5 var(--mono); color: var(--muted); }
+      .bin { font-weight: 600; color: var(--strong); }
+      .bin::before { content: ""; display: inline-block; width: .7em; height: .7em; margin-right: .6em; border-radius: 2px; background: var(--bin); }
+      .url pre { padding-right: 7rem; white-space: pre-wrap; overflow-wrap: anywhere; }
+      li pre code { padding: 0; white-space: inherit; background: none; }
+      #warning { padding-left: .9rem; border-left: 3px solid var(--accent); }
+      @media (max-width: 720px) { .yaml pre { padding-top: 3rem; } }
+    </style>
+  </head>
+  <body>
+    <nav class="top" aria-label="Główna">
+      <a href="/">Rafał Malinowski</a>
+      <a href="https://github.com/afterdesign/odpady-kalendarz">github</a>
+      <button type="button" id="mode" aria-label="Przełącz tryb jasny lub ciemny">◐</button>
+    </nav>
+    <main>
+      <header>
+        <p class="path"><span>~$</span> cat odpady.ics</p>
+        <h1>odpady-kalendarz</h1>
+        <p>
+          Terminy odbioru odpadów w gminie Dobra (Szczecińska) jako kalendarze do Home Assistant.
+          Znajdź swoją ulicę, skopiuj adres kalendarza i wklej go do integracji.
+        </p>
+        <ul class="meta" aria-label="O projekcie">
+          <li>Odświeżane co tydzień</li>
+          <li><a href="https://github.com/afterdesign/odpady-kalendarz">Pliki na GitHubie</a></li>
+        </ul>
+      </header>
+
+      <section>
+        <h2>Znajdź swoją ulicę</h2>
+        <div class="search">
+          <label for="query">Miejscowość lub ulica</label>
+          <input id="query" type="search" placeholder="np. Aloesowa" autocomplete="off" spellcheck="false"
+            role="combobox" aria-expanded="false" aria-controls="results" aria-autocomplete="list" disabled />
+          <ul id="results" role="listbox" aria-label="Znalezione ulice" hidden></ul>
+        </div>
+        <p id="status" role="status">Wczytuję listę ulic…</p>
+      </section>
+
+      <section id="street" aria-labelledby="street-name" hidden>
+        <h2 id="street-name"></h2>
+        <p id="numbers-field" hidden>
+          <label for="numbers">Numer domu</label>
+          <select id="numbers"></select>
+        </p>
+        <div class="table" id="pickups" hidden>
+          <table>
+            <thead><tr><th>Odpady</th><th>Najbliższy odbiór</th><th class="num">Kiedy</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <p id="warning" hidden></p>
+        <div class="url" hidden>
+          <p>Adres kalendarza:</p>
+          <div class="snippet" data-label="adres kalendarza"><pre><code data-url></code></pre></div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Zainstaluj integrację</h2>
+        <p>
+          Kalendarz odczytuje integracja
+          <a href="https://github.com/mampfes/hacs_waste_collection_schedule">Waste Collection Schedule</a>.
+          Jeśli już ją masz, pomiń ten krok.
+        </p>
+        <ol>
+          <li>Zainstaluj <a href="https://hacs.xyz/">HACS</a>, jeśli jeszcze go nie masz.</li>
+          <li><a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=mampfes&amp;repository=hacs_waste_collection_schedule&amp;category=integration">Otwórz integrację w HACS</a> i pobierz ją.</li>
+          <li>Zrestartuj Home Assistant.</li>
+        </ol>
+      </section>
+
+      <section>
+        <h2>Dodaj kalendarz przez klikanie</h2>
+        <p>Formularz integracji jest po angielsku, więc nazwy pól są tu takie, jakie zobaczysz na ekranie.</p>
+        <ol>
+          <li><a href="https://my.home-assistant.io/redirect/config_flow_start/?domain=waste_collection_schedule">Dodaj integrację Waste Collection Schedule</a> albo znajdź ją w <strong>Ustawienia → Urządzenia i usługi → Dodaj integrację</strong>.</li>
+          <li>W polu <strong>Country</strong> wybierz <strong>Generic</strong>, a nie Poland.</li>
+          <li>W polu <strong>Source</strong> wybierz <strong>ICS</strong>.</li>
+          <li>W polu <strong>Url</strong> wklej adres kalendarza. <span id="url-hint">Pojawi się tutaj, gdy wybierzesz ulicę i numer w wyszukiwarce.</span>
+            <div class="url" hidden><div class="snippet" data-label="adres kalendarza"><pre><code data-url></code></pre></div></div></li>
+          <li>W polu <strong>Calendar Title</strong> wpisz na przykład <strong>Odpady</strong>. Resztę pól zostaw bez zmian.</li>
+          <li>W ostatnim kroku nic nie zaznaczaj i zatwierdź. Terminy zobaczysz w zakładce <strong>Kalendarz</strong>.</li>
+        </ol>
+        <p>Jeśli chcesz też sensor z najbliższym odbiorem, w ostatnim kroku zaznacz <strong>Show Sensor Configurations</strong>.</p>
+      </section>
+
+      <section>
+        <h2>Albo dodaj go w YAML</h2>
+        <p>Wybierz jeden sposób. Jeśli użyjesz obu, terminy się zdublują.</p>
+        <ol>
+          <li>Dopisz do <code>configuration.yaml</code>. Jeśli masz już sekcję <code>sensor:</code>, dodaj do niej sam wpis z listy.
+            <div class="snippet yaml" data-label="konfiguracja YAML"><pre tabindex="0"><code id="yaml"></code></pre></div></li>
+          <li>Sprawdź konfigurację w <strong>Narzędzia deweloperskie → YAML</strong>.</li>
+          <li>Zrestartuj Home Assistant.</li>
+        </ol>
+      </section>
+    </main>
+    <footer>
+      Strona nieoficjalna, niezwiązana z gminą ani z Home Assistant. Nagłe zmiany mogą się pojawić z opóźnieniem,
+      więc w razie wątpliwości sprawdź harmonogram gminy.
+    </footer>
+    <script type="module">
+const BASE = "https://malinowski.dev/odpady-kalendarz/";
+const BINS = {
+  "Tworzywo sztuczne": "#F8C931", "Papier": "#239CD9", "Szkło": "#3CA349", "BIO": "#8a6238", "Zmieszane": "#6B747D",
+};
+const LIMIT = 40;
+const $ = id => document.getElementById(id);
+const input = $("query"), list = $("results");
+let streets = [], matches = [], active = -1, request = 0;
+
+const fold = text => text.toLowerCase().replace(/ł/g, "l").normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+  .replace(/\bul\b\.?/g, " ").replace(/[^a-z0-9]+/g, " ").trim();
+const node = (tag, text) => Object.assign(document.createElement(tag), { textContent: text });
+const today = () => new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Warsaw" }).format(new Date());
+
+function search() {
+  const words = fold(input.value).split(" ").filter(Boolean);
+  matches = words.length ? streets.filter(s => words.every(w => s.words.some(x => x.startsWith(w)))) : [];
+  list.replaceChildren(...matches.slice(0, LIMIT).map((s, i) => {
+    const item = node("li", s.street);
+    item.append(" ", node("span", s.town));
+    item.id = "result-" + i;
+    item.setAttribute("role", "option");
+    // mousedown zamiast click: wybór musi zdążyć przed utratą fokusu przez pole
+    item.addEventListener("mousedown", event => { event.preventDefault(); choose(s); });
+    return item;
+  }));
+  setOpen(matches.length > 0);
+  highlight(matches.length ? 0 : -1);
+  $("status").textContent = !words.length ? `Ulic w wyszukiwarce: ${streets.length}`
+    : !matches.length ? "Nie ma takiej ulicy. Sprawdź pisownię albo poszukaj „pozostałe adresy” w swojej miejscowości."
+    : matches.length > LIMIT ? `Wyniki: ${matches.length}, widać pierwsze ${LIMIT}. Dopisz kolejne litery.`
+    : `Wyniki: ${matches.length}`;
+}
+
+function setOpen(open) {
+  list.hidden = !open;
+  input.setAttribute("aria-expanded", open);
+  if (!open) input.removeAttribute("aria-activedescendant");
+}
+
+function highlight(index) {
+  active = index;
+  [...list.children].forEach((item, i) => item.setAttribute("aria-selected", i === index));
+  if (index < 0) return;
+  input.setAttribute("aria-activedescendant", "result-" + index);
+  list.children[index].scrollIntoView({ block: "nearest" });
+}
+
+input.addEventListener("input", search);
+input.addEventListener("focus", () => { if (input.value) search(); });
+input.addEventListener("blur", () => setOpen(false));
+input.addEventListener("keydown", event => {
+  if (event.key === "Escape") return setOpen(false);
+  if (list.hidden) return;
+  const count = list.children.length;
+  if (event.key === "ArrowDown") highlight((active + 1) % count);
+  else if (event.key === "ArrowUp") highlight((active - 1 + count) % count);
+  else if (event.key === "Enter") choose(matches[active]);
+  else return;
+  event.preventDefault();
+});
+
+function numbersLabel(file, all) {
+  const from = file.from || "0", to = file.to || "0";
+  if (from === "0" && to === "0" && !file.exceptions) return all.length > 1 ? "Pozostałe numery" : "Cała ulica";
+  const range = to === "0" ? `Od ${from}` : from === to ? from : `${from}–${to}`;
+  return file.exceptions ? `${range} (wyjątki: ${file.exceptions})` : range;
+}
+
+function choose(street) {
+  setOpen(false);
+  input.value = `${street.town}, ${street.street}`;
+  $("status").textContent = "";
+  $("street-name").textContent = `${street.street}, ${street.town}`;
+  $("numbers").replaceChildren(...street.files.map(f => new Option(numbersLabel(f, street.files), f.path)));
+  const several = street.files.length > 1;
+  if (several) {
+    const prompt = new Option("Wybierz numer…", "", true, true);
+    prompt.disabled = true;
+    $("numbers").prepend(prompt);
+  }
+  $("numbers-field").hidden = street.files.length === 1 && !street.files[0].exceptions
+    && numbersLabel(street.files[0], street.files) === "Cała ulica";
+  $("street").hidden = false;
+  history.replaceState(null, "", "#" + street.id);
+  if (several) {
+    request++;  // porzuca trwające wczytywanie poprzedniej ulicy
+    setUrl("");
+    showPickups([]);
+    $("warning").hidden = true;
+  } else showFile(street.files[0].path);
+}
+
+$("numbers").addEventListener("change", event => showFile(event.target.value));
+
+function setUrl(url) {
+  for (const code of document.querySelectorAll("[data-url]")) code.textContent = url;
+  for (const box of document.querySelectorAll(".url")) box.hidden = !url;
+  $("url-hint").hidden = Boolean(url);
+  $("yaml").textContent = `waste_collection_schedule:
+  sources:
+    - name: ics
+      args:
+        url: ${url || "ADRES_KALENDARZA"}
+      calendar_title: Odpady
+
+sensor:
+  - platform: waste_collection_schedule
+    name: Najbliższy odbiór odpadów
+    value_template: '{{ value.types | join(", ") }}: {{ value.date.strftime("%d.%m") }}'`;
+}
+
+function parseIcs(text) {
+  const next = {}, now = today();
+  for (const event of text.replace(/\r?\n /g, "").split("BEGIN:VEVENT").slice(1)) {
+    const day = /DTSTART;VALUE=DATE:(\d{4})(\d\d)(\d\d)/.exec(event);
+    const name = /SUMMARY:(.*)/.exec(event)[1].trim().replace(/\\(.)/g, "$1");
+    const date = day.slice(1).join("-");
+    next[name] ??= null;
+    if (date >= now && (!next[name] || date < next[name])) next[name] = date;
+  }
+  return next;
+}
+
+function when(date) {
+  const days = Math.round((Date.parse(date) - Date.parse(today())) / 864e5);
+  const text = new Date(date + "T12:00").toLocaleDateString("pl-PL", { weekday: "short", day: "numeric", month: "long" });
+  return [text, days === 0 ? "dzisiaj" : days === 1 ? "jutro" : `za ${days} dni`];
+}
+
+function showPickups(upcoming) {
+  $("pickups").hidden = !upcoming.length;
+  $("pickups").querySelector("tbody").replaceChildren(...upcoming.map(([name, date]) => {
+    const row = document.createElement("tr"), type = node("td", name), [text, relative] = when(date);
+    type.className = "bin";
+    type.style.setProperty("--bin", BINS[name] || "#888");
+    row.append(type, node("td", text), Object.assign(node("td", relative), { className: "num" }));
+    return row;
+  }));
+}
+
+async function showFile(path) {
+  const current = ++request;
+  setUrl(BASE + path);
+  showPickups([]);
+  $("warning").hidden = true;
+  let next;
+  try {
+    const response = await fetch(path);
+    if (!response.ok) throw new Error(response.status);
+    next = parseIcs(await response.text());
+  } catch {
+    if (current !== request) return;
+    $("warning").textContent = "Nie udało się wczytać terminów. Odśwież stronę i spróbuj ponownie.";
+    $("warning").hidden = false;
+    return;
+  }
+  if (current !== request) return;
+  const upcoming = Object.entries(next).filter(([, date]) => date).sort((a, b) => a[1].localeCompare(b[1]));
+  showPickups(upcoming);
+  const missing = Object.keys(BINS).filter(name => !(name in next));
+  if (missing.length) {
+    $("warning").textContent = `W danych dla tego adresu brakuje: ${missing.join(", ")}. Sprawdź te terminy w harmonogramie gminy.`;
+    $("warning").hidden = false;
+  }
+}
+
+function openFromHash() {
+  const street = streets.find(s => "#" + s.id === location.hash);
+  if (street) choose(street);
+}
+addEventListener("hashchange", openFromHash);
+
+setUrl("");
+fetch("index.json").then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(data => {
+  const compare = new Intl.Collator("pl").compare;
+  streets = data.map(s => ({ ...s, words: fold(`${s.town} ${s.street}`).split(" ") }))
+    .sort((a, b) => compare(a.street, b.street) || compare(a.town, b.town));
+  input.disabled = false;
+  $("status").textContent = `Ulic w wyszukiwarce: ${streets.length}`;
+  openFromHash();
+}).catch(() => { $("status").textContent = "Nie udało się wczytać listy ulic. Odśwież stronę."; });
+    </script>
+  </body>
+</html>
