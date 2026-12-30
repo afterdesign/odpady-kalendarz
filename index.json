@@ -1,0 +1,5874 @@
+[
+ {
+  "id": "bezrzecze/aloesowa",
+  "town": "Bezrzecze",
+  "street": "Aloesowa",
+  "files": [
+   {
+    "path": "bezrzecze/aloesowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/ametystowa",
+  "town": "Bezrzecze",
+  "street": "Ametystowa",
+  "files": [
+   {
+    "path": "bezrzecze/ametystowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/anyzkowa",
+  "town": "Bezrzecze",
+  "street": "Anyżkowa",
+  "files": [
+   {
+    "path": "bezrzecze/anyzkowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/azaliowa",
+  "town": "Bezrzecze",
+  "street": "Azaliowa",
+  "files": [
+   {
+    "path": "bezrzecze/azaliowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/bazyliowa",
+  "town": "Bezrzecze",
+  "street": "Bazyliowa",
+  "files": [
+   {
+    "path": "bezrzecze/bazyliowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/berberysowa",
+  "town": "Bezrzecze",
+  "street": "Berberysowa",
+  "files": [
+   {
+    "path": "bezrzecze/berberysowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/bluszczowa",
+  "town": "Bezrzecze",
+  "street": "Bluszczowa",
+  "files": [
+   {
+    "path": "bezrzecze/bluszczowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/brylantowa",
+  "town": "Bezrzecze",
+  "street": "Brylantowa",
+  "files": [
+   {
+    "path": "bezrzecze/brylantowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/bukszpanowa",
+  "town": "Bezrzecze",
+  "street": "Bukszpanowa",
+  "files": [
+   {
+    "path": "bezrzecze/bukszpanowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/cynamonowa",
+  "town": "Bezrzecze",
+  "street": "Cynamonowa",
+  "files": [
+   {
+    "path": "bezrzecze/cynamonowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/diamentowa",
+  "town": "Bezrzecze",
+  "street": "Diamentowa",
+  "files": [
+   {
+    "path": "bezrzecze/diamentowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/drozdowa",
+  "town": "Bezrzecze",
+  "street": "Drozdowa",
+  "files": [
+   {
+    "path": "bezrzecze/drozdowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/dworska",
+  "town": "Bezrzecze",
+  "street": "Dworska",
+  "files": [
+   {
+    "path": "bezrzecze/dworska.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/gorna",
+  "town": "Bezrzecze",
+  "street": "Górna",
+  "files": [
+   {
+    "path": "bezrzecze/gorna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/gozdzikowa",
+  "town": "Bezrzecze",
+  "street": "Goździkowa",
+  "files": [
+   {
+    "path": "bezrzecze/gozdzikowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/herbaciana",
+  "town": "Bezrzecze",
+  "street": "Herbaciana",
+  "files": [
+   {
+    "path": "bezrzecze/herbaciana.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/holenderska",
+  "town": "Bezrzecze",
+  "street": "Holenderska",
+  "files": [
+   {
+    "path": "bezrzecze/holenderska.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/imbirowa",
+  "town": "Bezrzecze",
+  "street": "Imbirowa",
+  "files": [
+   {
+    "path": "bezrzecze/imbirowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/jaspisowa",
+  "town": "Bezrzecze",
+  "street": "Jaspisowa",
+  "files": [
+   {
+    "path": "bezrzecze/jaspisowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/jesionowa",
+  "town": "Bezrzecze",
+  "street": "Jesionowa",
+  "files": [
+   {
+    "path": "bezrzecze/jesionowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/karmelowa",
+  "town": "Bezrzecze",
+  "street": "Karmelowa",
+  "files": [
+   {
+    "path": "bezrzecze/karmelowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/kminkowa",
+  "town": "Bezrzecze",
+  "street": "Kminkowa",
+  "files": [
+   {
+    "path": "bezrzecze/kminkowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/koralowa",
+  "town": "Bezrzecze",
+  "street": "Koralowa",
+  "files": [
+   {
+    "path": "bezrzecze/koralowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/korzenna",
+  "town": "Bezrzecze",
+  "street": "Korzenna",
+  "files": [
+   {
+    "path": "bezrzecze/korzenna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/koscielna",
+  "town": "Bezrzecze",
+  "street": "Kościelna",
+  "files": [
+   {
+    "path": "bezrzecze/koscielna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/maciejki",
+  "town": "Bezrzecze",
+  "street": "Maciejki",
+  "files": [
+   {
+    "path": "bezrzecze/maciejki.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/mahoniowa",
+  "town": "Bezrzecze",
+  "street": "Mahoniowa",
+  "files": [
+   {
+    "path": "bezrzecze/mahoniowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/mietowa",
+  "town": "Bezrzecze",
+  "street": "Miętowa",
+  "files": [
+   {
+    "path": "bezrzecze/mietowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/na-wzgorzu",
+  "town": "Bezrzecze",
+  "street": "Na Wzgórzu",
+  "files": [
+   {
+    "path": "bezrzecze/na-wzgorzu.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/nad-ruczajem",
+  "town": "Bezrzecze",
+  "street": "Nad Ruczajem",
+  "files": [
+   {
+    "path": "bezrzecze/nad-ruczajem.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/nastrojowa",
+  "town": "Bezrzecze",
+  "street": "Nastrojowa",
+  "files": [
+   {
+    "path": "bezrzecze/nastrojowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/nowolesna",
+  "town": "Bezrzecze",
+  "street": "Nowoleśna",
+  "files": [
+   {
+    "path": "bezrzecze/nowolesna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/nowowiejska",
+  "town": "Bezrzecze",
+  "street": "Nowowiejska",
+  "files": [
+   {
+    "path": "bezrzecze/nowowiejska.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/osiedle-lesne",
+  "town": "Bezrzecze",
+  "street": "Osiedle Leśne",
+  "files": [
+   {
+    "path": "bezrzecze/osiedle-lesne.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/panska",
+  "town": "Bezrzecze",
+  "street": "Pańska",
+  "files": [
+   {
+    "path": "bezrzecze/panska.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/parkowa",
+  "town": "Bezrzecze",
+  "street": "Parkowa",
+  "files": [
+   {
+    "path": "bezrzecze/parkowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/perlowa",
+  "town": "Bezrzecze",
+  "street": "Perłowa",
+  "files": [
+   {
+    "path": "bezrzecze/perlowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/platynowa",
+  "town": "Bezrzecze",
+  "street": "Platynowa",
+  "files": [
+   {
+    "path": "bezrzecze/platynowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/podlesna",
+  "town": "Bezrzecze",
+  "street": "Podleśna",
+  "files": [
+   {
+    "path": "bezrzecze/podlesna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/promienna",
+  "town": "Bezrzecze",
+  "street": "Promienna",
+  "files": [
+   {
+    "path": "bezrzecze/promienna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/rajska",
+  "town": "Bezrzecze",
+  "street": "Rajska",
+  "files": [
+   {
+    "path": "bezrzecze/rajska.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/sosnowa",
+  "town": "Bezrzecze",
+  "street": "Sosnowa",
+  "files": [
+   {
+    "path": "bezrzecze/sosnowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/spokojna",
+  "town": "Bezrzecze",
+  "street": "Spokojna",
+  "files": [
+   {
+    "path": "bezrzecze/spokojna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/starowiejska",
+  "town": "Bezrzecze",
+  "street": "Starowiejska",
+  "files": [
+   {
+    "path": "bezrzecze/starowiejska.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/szafirowa",
+  "town": "Bezrzecze",
+  "street": "Szafirowa",
+  "files": [
+   {
+    "path": "bezrzecze/szafirowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/szkolna",
+  "town": "Bezrzecze",
+  "street": "Szkolna",
+  "files": [
+   {
+    "path": "bezrzecze/szkolna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/tymiankowa",
+  "town": "Bezrzecze",
+  "street": "Tymiankowa",
+  "files": [
+   {
+    "path": "bezrzecze/tymiankowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/urocza",
+  "town": "Bezrzecze",
+  "street": "Urocza",
+  "files": [
+   {
+    "path": "bezrzecze/urocza.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/wilanowska",
+  "town": "Bezrzecze",
+  "street": "Wilanowska",
+  "files": [
+   {
+    "path": "bezrzecze/wilanowska.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/willowa",
+  "town": "Bezrzecze",
+  "street": "Willowa",
+  "files": [
+   {
+    "path": "bezrzecze/willowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/wronia",
+  "town": "Bezrzecze",
+  "street": "Wronia",
+  "files": [
+   {
+    "path": "bezrzecze/wronia.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/zasciankowa",
+  "town": "Bezrzecze",
+  "street": "Zaściankowa",
+  "files": [
+   {
+    "path": "bezrzecze/zasciankowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "bezrzecze/ziolowa",
+  "town": "Bezrzecze",
+  "street": "Ziołowa",
+  "files": [
+   {
+    "path": "bezrzecze/ziolowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "buk/cicha-oaza",
+  "town": "Buk",
+  "street": "Cicha Oaza",
+  "files": [
+   {
+    "path": "buk/cicha-oaza.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "buk/czarnego-bzu",
+  "town": "Buk",
+  "street": "Czarnego Bzu",
+  "files": [
+   {
+    "path": "buk/czarnego-bzu.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "buk/lesne-wzgorze",
+  "town": "Buk",
+  "street": "Leśne Wzgórze",
+  "files": [
+   {
+    "path": "buk/lesne-wzgorze.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "buk/lesne-zacisze",
+  "town": "Buk",
+  "street": "Leśne Zacisze",
+  "files": [
+   {
+    "path": "buk/lesne-zacisze.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "buk/pozostale-adresy",
+  "town": "Buk",
+  "street": "pozostałe adresy",
+  "files": [
+   {
+    "path": "buk/pozostale-adresy.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "buk/przylesna",
+  "town": "Buk",
+  "street": "Przyleśna",
+  "files": [
+   {
+    "path": "buk/przylesna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "buk/romantyczna",
+  "town": "Buk",
+  "street": "Romantyczna",
+  "files": [
+   {
+    "path": "buk/romantyczna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "buk/zielona-polana",
+  "town": "Buk",
+  "street": "Zielona Polana",
+  "files": [
+   {
+    "path": "buk/zielona-polana.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/bananowa",
+  "town": "Dobra",
+  "street": "Bananowa",
+  "files": [
+   {
+    "path": "dobra/bananowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/bialej-brzozy",
+  "town": "Dobra",
+  "street": "Białej Brzozy",
+  "files": [
+   {
+    "path": "dobra/bialej-brzozy.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/biedronki",
+  "town": "Dobra",
+  "street": "Biedronki",
+  "files": [
+   {
+    "path": "dobra/biedronki.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/borowikowa",
+  "town": "Dobra",
+  "street": "Borowikowa",
+  "files": [
+   {
+    "path": "dobra/borowikowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/borowkowa",
+  "town": "Dobra",
+  "street": "Borówkowa",
+  "files": [
+   {
+    "path": "dobra/borowkowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/bukowa",
+  "town": "Dobra",
+  "street": "Bukowa",
+  "files": [
+   {
+    "path": "dobra/bukowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/cesarska",
+  "town": "Dobra",
+  "street": "Cesarska",
+  "files": [
+   {
+    "path": "dobra/cesarska.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/chabrowa",
+  "town": "Dobra",
+  "street": "Chabrowa",
+  "files": [
+   {
+    "path": "dobra/chabrowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/cykady",
+  "town": "Dobra",
+  "street": "Cykady",
+  "files": [
+   {
+    "path": "dobra/cykady.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/cyprysowa",
+  "town": "Dobra",
+  "street": "Cyprysowa",
+  "files": [
+   {
+    "path": "dobra/cyprysowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/czajki",
+  "town": "Dobra",
+  "street": "Czajki",
+  "files": [
+   {
+    "path": "dobra/czajki.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/daglezji",
+  "town": "Dobra",
+  "street": "Daglezji",
+  "files": [
+   {
+    "path": "dobra/daglezji.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/daktylowa",
+  "town": "Dobra",
+  "street": "Daktylowa",
+  "files": [
+   {
+    "path": "dobra/daktylowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/debowa",
+  "town": "Dobra",
+  "street": "Dębowa",
+  "files": [
+   {
+    "path": "dobra/debowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/dereszowa",
+  "town": "Dobra",
+  "street": "Dereszowa",
+  "files": [
+   {
+    "path": "dobra/dereszowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/derkacza",
+  "town": "Dobra",
+  "street": "Derkacza",
+  "files": [
+   {
+    "path": "dobra/derkacza.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/dobrawki",
+  "town": "Dobra",
+  "street": "Dobrawki",
+  "files": [
+   {
+    "path": "dobra/dobrawki.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/dolina-mgiel",
+  "town": "Dobra",
+  "street": "Dolina Mgieł",
+  "files": [
+   {
+    "path": "dobra/dolina-mgiel.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/fantazja",
+  "town": "Dobra",
+  "street": "Fantazja",
+  "files": [
+   {
+    "path": "dobra/fantazja.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/frezjowa",
+  "town": "Dobra",
+  "street": "Frezjowa",
+  "files": [
+   {
+    "path": "dobra/frezjowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/graniczna",
+  "town": "Dobra",
+  "street": "Graniczna",
+  "files": [
+   {
+    "path": "dobra/graniczna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   },
+   {
+    "path": "dobra/graniczna/23-55.ics",
+    "from": "23",
+    "to": "55",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/hebanowa",
+  "town": "Dobra",
+  "street": "Hebanowa",
+  "files": [
+   {
+    "path": "dobra/hebanowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/husarska",
+  "town": "Dobra",
+  "street": "Husarska",
+  "files": [
+   {
+    "path": "dobra/husarska.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/iglasta",
+  "town": "Dobra",
+  "street": "Iglasta",
+  "files": [
+   {
+    "path": "dobra/iglasta.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/jagodowa",
+  "town": "Dobra",
+  "street": "Jagodowa",
+  "files": [
+   {
+    "path": "dobra/jagodowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   },
+   {
+    "path": "dobra/jagodowa/13-34.ics",
+    "from": "13",
+    "to": "34",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/jasminowa",
+  "town": "Dobra",
+  "street": "Jaśminowa",
+  "files": [
+   {
+    "path": "dobra/jasminowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/jaworowa",
+  "town": "Dobra",
+  "street": "Jaworowa",
+  "files": [
+   {
+    "path": "dobra/jaworowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/jezdziecka",
+  "town": "Dobra",
+  "street": "Jeździecka",
+  "files": [
+   {
+    "path": "dobra/jezdziecka.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/jodlowa",
+  "town": "Dobra",
+  "street": "Jodłowa",
+  "files": [
+   {
+    "path": "dobra/jodlowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/kaczencowa",
+  "town": "Dobra",
+  "street": "Kaczeńcowa",
+  "files": [
+   {
+    "path": "dobra/kaczencowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/kameliowa",
+  "town": "Dobra",
+  "street": "Kameliowa",
+  "files": [
+   {
+    "path": "dobra/kameliowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/karmazynowa",
+  "town": "Dobra",
+  "street": "Karmazynowa",
+  "files": [
+   {
+    "path": "dobra/karmazynowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/karpacka",
+  "town": "Dobra",
+  "street": "Karpacka",
+  "files": [
+   {
+    "path": "dobra/karpacka.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/kasztanowa",
+  "town": "Dobra",
+  "street": "Kasztanowa",
+  "files": [
+   {
+    "path": "dobra/kasztanowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/klasztorna",
+  "town": "Dobra",
+  "street": "Klasztorna",
+  "files": [
+   {
+    "path": "dobra/klasztorna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/konwaliowa",
+  "town": "Dobra",
+  "street": "Konwaliowa",
+  "files": [
+   {
+    "path": "dobra/konwaliowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/kosodrzewiny",
+  "town": "Dobra",
+  "street": "Kosodrzewiny",
+  "files": [
+   {
+    "path": "dobra/kosodrzewiny.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/krajobrazowa",
+  "town": "Dobra",
+  "street": "Krajobrazowa",
+  "files": [
+   {
+    "path": "dobra/krajobrazowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/lawendowa",
+  "town": "Dobra",
+  "street": "Lawendowa",
+  "files": [
+   {
+    "path": "dobra/lawendowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/lazurowa",
+  "town": "Dobra",
+  "street": "Lazurowa",
+  "files": [
+   {
+    "path": "dobra/lazurowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/limonkowa",
+  "town": "Dobra",
+  "street": "Limonkowa",
+  "files": [
+   {
+    "path": "dobra/limonkowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/migdalowa",
+  "town": "Dobra",
+  "street": "Migdałowa",
+  "files": [
+   {
+    "path": "dobra/migdalowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/na-stoku",
+  "town": "Dobra",
+  "street": "Na Stoku",
+  "files": [
+   {
+    "path": "dobra/na-stoku.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/nagietkowa",
+  "town": "Dobra",
+  "street": "Nagietkowa",
+  "files": [
+   {
+    "path": "dobra/nagietkowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/okrezna",
+  "town": "Dobra",
+  "street": "Okrężna",
+  "files": [
+   {
+    "path": "dobra/okrezna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/oliwkowa",
+  "town": "Dobra",
+  "street": "Oliwkowa",
+  "files": [
+   {
+    "path": "dobra/oliwkowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/orzechowa",
+  "town": "Dobra",
+  "street": "Orzechowa",
+  "files": [
+   {
+    "path": "dobra/orzechowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/paproci",
+  "town": "Dobra",
+  "street": "Paproci",
+  "files": [
+   {
+    "path": "dobra/paproci.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/piesza",
+  "town": "Dobra",
+  "street": "Piesza",
+  "files": [
+   {
+    "path": "dobra/piesza.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/platanowa",
+  "town": "Dobra",
+  "street": "Platanowa",
+  "files": [
+   {
+    "path": "dobra/platanowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/plenerowa",
+  "town": "Dobra",
+  "street": "Plenerowa",
+  "files": [
+   {
+    "path": "dobra/plenerowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/pod-lasem",
+  "town": "Dobra",
+  "street": "Pod Lasem",
+  "files": [
+   {
+    "path": "dobra/pod-lasem.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/pod-sosnami",
+  "town": "Dobra",
+  "street": "Pod Sosnami",
+  "files": [
+   {
+    "path": "dobra/pod-sosnami.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/poetycka",
+  "town": "Dobra",
+  "street": "Poetycka",
+  "files": [
+   {
+    "path": "dobra/poetycka.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/porcelanowa",
+  "town": "Dobra",
+  "street": "Porcelanowa",
+  "files": [
+   {
+    "path": "dobra/porcelanowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/poziomkowa",
+  "town": "Dobra",
+  "street": "Poziomkowa",
+  "files": [
+   {
+    "path": "dobra/poziomkowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/pozostale-adresy",
+  "town": "Dobra",
+  "street": "pozostałe adresy",
+  "files": [
+   {
+    "path": "dobra/pozostale-adresy.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/projektowa",
+  "town": "Dobra",
+  "street": "Projektowa",
+  "files": [
+   {
+    "path": "dobra/projektowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/przyjazna",
+  "town": "Dobra",
+  "street": "Przyjazna",
+  "files": [
+   {
+    "path": "dobra/przyjazna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/przyjemna",
+  "town": "Dobra",
+  "street": "Przyjemna",
+  "files": [
+   {
+    "path": "dobra/przyjemna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/przytulna",
+  "town": "Dobra",
+  "street": "Przytulna",
+  "files": [
+   {
+    "path": "dobra/przytulna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/rajskiego-ogrodu",
+  "town": "Dobra",
+  "street": "Rajskiego Ogrodu",
+  "files": [
+   {
+    "path": "dobra/rajskiego-ogrodu.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/rozy-wiatrow",
+  "town": "Dobra",
+  "street": "Róży Wiatrów",
+  "files": [
+   {
+    "path": "dobra/rozy-wiatrow.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/rudawki",
+  "town": "Dobra",
+  "street": "Rudawki",
+  "files": [
+   {
+    "path": "dobra/rudawki.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/rycerska",
+  "town": "Dobra",
+  "street": "Rycerska",
+  "files": [
+   {
+    "path": "dobra/rycerska.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/rzekotki",
+  "town": "Dobra",
+  "street": "Rzekotki",
+  "files": [
+   {
+    "path": "dobra/rzekotki.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/salamandry",
+  "town": "Dobra",
+  "street": "Salamandry",
+  "files": [
+   {
+    "path": "dobra/salamandry.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/sasankowa",
+  "town": "Dobra",
+  "street": "Sasankowa",
+  "files": [
+   {
+    "path": "dobra/sasankowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/sekwojowa",
+  "town": "Dobra",
+  "street": "Sekwojowa",
+  "files": [
+   {
+    "path": "dobra/sekwojowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/sloneczna-dolina",
+  "town": "Dobra",
+  "street": "Słoneczna Dolina",
+  "files": [
+   {
+    "path": "dobra/sloneczna-dolina.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/spacerowa",
+  "town": "Dobra",
+  "street": "Spacerowa",
+  "files": [
+   {
+    "path": "dobra/spacerowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/spelnionych-marzen",
+  "town": "Dobra",
+  "street": "Spełnionych Marzeń",
+  "files": [
+   {
+    "path": "dobra/spelnionych-marzen.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/sportowa",
+  "town": "Dobra",
+  "street": "Sportowa",
+  "files": [
+   {
+    "path": "dobra/sportowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/stokrotki",
+  "town": "Dobra",
+  "street": "Stokrotki",
+  "files": [
+   {
+    "path": "dobra/stokrotki.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/storczykowa",
+  "town": "Dobra",
+  "street": "Storczykowa",
+  "files": [
+   {
+    "path": "dobra/storczykowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/szafranowa",
+  "town": "Dobra",
+  "street": "Szafranowa",
+  "files": [
+   {
+    "path": "dobra/szafranowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/szczecinska",
+  "town": "Dobra",
+  "street": "Szczecińska",
+  "files": [
+   {
+    "path": "dobra/szczecinska.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/szczesliwa",
+  "town": "Dobra",
+  "street": "Szczęśliwa",
+  "files": [
+   {
+    "path": "dobra/szczesliwa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/traszki",
+  "town": "Dobra",
+  "street": "Traszki",
+  "files": [
+   {
+    "path": "dobra/traszki.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/trzcinowa",
+  "town": "Dobra",
+  "street": "Trzcinowa",
+  "files": [
+   {
+    "path": "dobra/trzcinowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/tulipanowa",
+  "town": "Dobra",
+  "street": "Tulipanowa",
+  "files": [
+   {
+    "path": "dobra/tulipanowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/turkusowa",
+  "town": "Dobra",
+  "street": "Turkusowa",
+  "files": [
+   {
+    "path": "dobra/turkusowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/ulanska",
+  "town": "Dobra",
+  "street": "Ułańska",
+  "files": [
+   {
+    "path": "dobra/ulanska.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/wazki",
+  "town": "Dobra",
+  "street": "Ważki",
+  "files": [
+   {
+    "path": "dobra/wazki.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/wichrowe-wzgorze",
+  "town": "Dobra",
+  "street": "Wichrowe Wzgórze",
+  "files": [
+   {
+    "path": "dobra/wichrowe-wzgorze.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/widok",
+  "town": "Dobra",
+  "street": "Widok",
+  "files": [
+   {
+    "path": "dobra/widok.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/wiklinowa",
+  "town": "Dobra",
+  "street": "Wiklinowa",
+  "files": [
+   {
+    "path": "dobra/wiklinowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/zagajnikowa",
+  "town": "Dobra",
+  "street": "Zagajnikowa",
+  "files": [
+   {
+    "path": "dobra/zagajnikowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/zagrodowa",
+  "town": "Dobra",
+  "street": "Zagrodowa",
+  "files": [
+   {
+    "path": "dobra/zagrodowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/zakatek",
+  "town": "Dobra",
+  "street": "Zakątek",
+  "files": [
+   {
+    "path": "dobra/zakatek.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/zielona-dolina",
+  "town": "Dobra",
+  "street": "Zielona Dolina",
+  "files": [
+   {
+    "path": "dobra/zielona-dolina.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "dobra/zielona-gorka",
+  "town": "Dobra",
+  "street": "Zielona Górka",
+  "files": [
+   {
+    "path": "dobra/zielona-gorka.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "doluje/antylopy",
+  "town": "Dołuje",
+  "street": "Antylopy",
+  "files": [
+   {
+    "path": "doluje/antylopy.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "doluje/blawatkowa",
+  "town": "Dołuje",
+  "street": "Bławatkowa",
+  "files": [
+   {
+    "path": "doluje/blawatkowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "doluje/bociana",
+  "town": "Dołuje",
+  "street": "Bociana",
+  "files": [
+   {
+    "path": "doluje/bociana.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "doluje/bratkowa",
+  "town": "Dołuje",
+  "street": "Bratkowa",
+  "files": [
+   {
+    "path": "doluje/bratkowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "doluje/brzoskwiniowa",
+  "town": "Dołuje",
+  "street": "Brzoskwiniowa",
+  "files": [
+   {
+    "path": "doluje/brzoskwiniowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "doluje/daniela",
+  "town": "Dołuje",
+  "street": "Daniela",
+  "files": [
+   {
+    "path": "doluje/daniela.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "doluje/feniksa",
+  "town": "Dołuje",
+  "street": "Feniksa",
+  "files": [
+   {
+    "path": "doluje/feniksa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "doluje/fiolkowa",
+  "town": "Dołuje",
+  "street": "Fiołkowa",
+  "files": [
+   {
+    "path": "doluje/fiolkowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "doluje/geparda",
+  "town": "Dołuje",
+  "street": "Geparda",
+  "files": [
+   {
+    "path": "doluje/geparda.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "doluje/golebia",
+  "town": "Dołuje",
+  "street": "Gołebia",
+  "files": [
+   {
+    "path": "doluje/golebia.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   },
+   {
+    "path": "doluje/golebia/1-36.ics",
+    "from": "1",
+    "to": "36",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "doluje/gronostajowa",
+  "town": "Dołuje",
+  "street": "Gronostajowa",
+  "files": [
+   {
+    "path": "doluje/gronostajowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "doluje/irysowa",
+  "town": "Dołuje",
+  "street": "Irysowa",
+  "files": [
+   {
+    "path": "doluje/irysowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "doluje/jaguara",
+  "town": "Dołuje",
+  "street": "Jaguara",
+  "files": [
+   {
+    "path": "doluje/jaguara.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "doluje/jesienny-sad",
+  "town": "Dołuje",
+  "street": "Jesienny Sad",
+  "files": [
+   {
+    "path": "doluje/jesienny-sad.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "doluje/jezowa",
+  "town": "Dołuje",
+  "street": "Jeżowa",
+  "files": [
+   {
+    "path": "doluje/jezowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "doluje/kolibra",
+  "town": "Dołuje",
+  "street": "Kolibra",
+  "files": [
+   {
+    "path": "doluje/kolibra.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "doluje/krokusowa",
+  "town": "Dołuje",
+  "street": "Krokusowa",
+  "files": [
+   {
+    "path": "doluje/krokusowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "doluje/kwitnacy-sad",
+  "town": "Dołuje",
+  "street": "Kwitnący Sad",
+  "files": [
+   {
+    "path": "doluje/kwitnacy-sad.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "doluje/lisia",
+  "town": "Dołuje",
+  "street": "Lisia",
+  "files": [
+   {
+    "path": "doluje/lisia.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "doluje/losiowa",
+  "town": "Dołuje",
+  "street": "Łosiowa",
+  "files": [
+   {
+    "path": "doluje/losiowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "doluje/makowa",
+  "town": "Dołuje",
+  "street": "Makowa",
+  "files": [
+   {
+    "path": "doluje/makowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "doluje/malwowa",
+  "town": "Dołuje",
+  "street": "Malwowa",
+  "files": [
+   {
+    "path": "doluje/malwowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "doluje/norki",
+  "town": "Dołuje",
+  "street": "Norki",
+  "files": [
+   {
+    "path": "doluje/norki.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "doluje/perkoza",
+  "town": "Dołuje",
+  "street": "Perkoza",
+  "files": [
+   {
+    "path": "doluje/perkoza.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "doluje/piekna",
+  "town": "Dołuje",
+  "street": "Piękna",
+  "files": [
+   {
+    "path": "doluje/piekna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "doluje/piekny-sad",
+  "town": "Dołuje",
+  "street": "Piękny Sad",
+  "files": [
+   {
+    "path": "doluje/piekny-sad.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "doluje/rumiankowa",
+  "town": "Dołuje",
+  "street": "Rumiankowa",
+  "files": [
+   {
+    "path": "doluje/rumiankowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "doluje/rysiowa",
+  "town": "Dołuje",
+  "street": "Rysiowa",
+  "files": [
+   {
+    "path": "doluje/rysiowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "doluje/sarnia",
+  "town": "Dołuje",
+  "street": "Sarnia",
+  "files": [
+   {
+    "path": "doluje/sarnia.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "doluje/sloneczny-sad",
+  "town": "Dołuje",
+  "street": "Słoneczny Sad",
+  "files": [
+   {
+    "path": "doluje/sloneczny-sad.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "doluje/sobolowa",
+  "town": "Dołuje",
+  "street": "Sobolowa",
+  "files": [
+   {
+    "path": "doluje/sobolowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "doluje/swistaka",
+  "town": "Dołuje",
+  "street": "Świstaka",
+  "files": [
+   {
+    "path": "doluje/swistaka.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "doluje/tarpana",
+  "town": "Dołuje",
+  "street": "Tarpana",
+  "files": [
+   {
+    "path": "doluje/tarpana.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "doluje/tura",
+  "town": "Dołuje",
+  "street": "Tura",
+  "files": [
+   {
+    "path": "doluje/tura.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "doluje/tygrysia",
+  "town": "Dołuje",
+  "street": "Tygrysia",
+  "files": [
+   {
+    "path": "doluje/tygrysia.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "doluje/wiewiorcza",
+  "town": "Dołuje",
+  "street": "Wiewiórcza",
+  "files": [
+   {
+    "path": "doluje/wiewiorcza.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "doluje/wilcza",
+  "town": "Dołuje",
+  "street": "Wilcza",
+  "files": [
+   {
+    "path": "doluje/wilcza.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "doluje/wisniowy-sad",
+  "town": "Dołuje",
+  "street": "Wiśniowy Sad",
+  "files": [
+   {
+    "path": "doluje/wisniowy-sad.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "doluje/wrzosowa",
+  "town": "Dołuje",
+  "street": "Wrzosowa",
+  "files": [
+   {
+    "path": "doluje/wrzosowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "doluje/zebry",
+  "town": "Dołuje",
+  "street": "Zebry",
+  "files": [
+   {
+    "path": "doluje/zebry.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "doluje/zimowy-sad",
+  "town": "Dołuje",
+  "street": "Zimowy Sad",
+  "files": [
+   {
+    "path": "doluje/zimowy-sad.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "doluje/zubrza",
+  "town": "Dołuje",
+  "street": "Żubrza",
+  "files": [
+   {
+    "path": "doluje/zubrza.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "grzepnica/agatowa",
+  "town": "Grzepnica",
+  "street": "Agatowa",
+  "files": [
+   {
+    "path": "grzepnica/agatowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "grzepnica/alabastrowa",
+  "town": "Grzepnica",
+  "street": "Alabastrowa",
+  "files": [
+   {
+    "path": "grzepnica/alabastrowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "grzepnica/cyrkoniowa",
+  "town": "Grzepnica",
+  "street": "Cyrkoniowa",
+  "files": [
+   {
+    "path": "grzepnica/cyrkoniowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "grzepnica/granitowa",
+  "town": "Grzepnica",
+  "street": "Granitowa",
+  "files": [
+   {
+    "path": "grzepnica/granitowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "grzepnica/kwiat-jabloni",
+  "town": "Grzepnica",
+  "street": "Kwiat Jabłoni",
+  "files": [
+   {
+    "path": "grzepnica/kwiat-jabloni.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "grzepnica/kwiat-lotosu",
+  "town": "Grzepnica",
+  "street": "Kwiat Lotosu",
+  "files": [
+   {
+    "path": "grzepnica/kwiat-lotosu.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "grzepnica/malachitowa",
+  "town": "Grzepnica",
+  "street": "Malachitowa",
+  "files": [
+   {
+    "path": "grzepnica/malachitowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "grzepnica/onyksowa",
+  "town": "Grzepnica",
+  "street": "Onyksowa",
+  "files": [
+   {
+    "path": "grzepnica/onyksowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "grzepnica/pozostale-adresy",
+  "town": "Grzepnica",
+  "street": "pozostałe adresy",
+  "files": [
+   {
+    "path": "grzepnica/pozostale-adresy.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "grzepnica/rezydencka",
+  "town": "Grzepnica",
+  "street": "Rezydencka",
+  "files": [
+   {
+    "path": "grzepnica/rezydencka.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "koscino/bazanta",
+  "town": "Kościno",
+  "street": "Bażanta",
+  "files": [
+   {
+    "path": "koscino/bazanta.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "koscino/bielika",
+  "town": "Kościno",
+  "street": "Bielika",
+  "files": [
+   {
+    "path": "koscino/bielika.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "koscino/czapli",
+  "town": "Kościno",
+  "street": "Czapli",
+  "files": [
+   {
+    "path": "koscino/czapli.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "koscino/drozda",
+  "town": "Kościno",
+  "street": "Drozda",
+  "files": [
+   {
+    "path": "koscino/drozda.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "koscino/kormorana",
+  "town": "Kościno",
+  "street": "Kormorana",
+  "files": [
+   {
+    "path": "koscino/kormorana.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "koscino/koscino",
+  "town": "Kościno",
+  "street": "Kościno",
+  "files": [
+   {
+    "path": "koscino/koscino.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "koscino/kruka",
+  "town": "Kościno",
+  "street": "Kruka",
+  "files": [
+   {
+    "path": "koscino/kruka.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "koscino/labedzia",
+  "town": "Kościno",
+  "street": "Łabędzia",
+  "files": [
+   {
+    "path": "koscino/labedzia.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "koscino/pozostale-adresy",
+  "town": "Kościno",
+  "street": "pozostałe adresy",
+  "files": [
+   {
+    "path": "koscino/pozostale-adresy.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "koscino/rajskiego-ptaka",
+  "town": "Kościno",
+  "street": "Rajskiego Ptaka",
+  "files": [
+   {
+    "path": "koscino/rajskiego-ptaka.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "koscino/sojki",
+  "town": "Kościno",
+  "street": "Sójki",
+  "files": [
+   {
+    "path": "koscino/sojki.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "koscino/sowy",
+  "town": "Kościno",
+  "street": "Sowy",
+  "files": [
+   {
+    "path": "koscino/sowy.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "koscino/sroki",
+  "town": "Kościno",
+  "street": "Sroki",
+  "files": [
+   {
+    "path": "koscino/sroki.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "koscino/zieby",
+  "town": "Kościno",
+  "street": "Zięby",
+  "files": [
+   {
+    "path": "koscino/zieby.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "koscino/zurawia",
+  "town": "Kościno",
+  "street": "Żurawia",
+  "files": [
+   {
+    "path": "koscino/zurawia.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "legi/modra",
+  "town": "Łęgi",
+  "street": "Modra",
+  "files": [
+   {
+    "path": "legi/modra.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "legi/na-swidwie",
+  "town": "Łęgi",
+  "street": "Na Świdwie",
+  "files": [
+   {
+    "path": "legi/na-swidwie.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "legi/polnocna",
+  "town": "Łęgi",
+  "street": "Północna",
+  "files": [
+   {
+    "path": "legi/polnocna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "legi/pomaranczowa",
+  "town": "Łęgi",
+  "street": "Pomarańczowa",
+  "files": [
+   {
+    "path": "legi/pomaranczowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "legi/wschodnia",
+  "town": "Łęgi",
+  "street": "Wschodnia",
+  "files": [
+   {
+    "path": "legi/wschodnia.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "legi/zachodnia",
+  "town": "Łęgi",
+  "street": "Zachodnia",
+  "files": [
+   {
+    "path": "legi/zachodnia.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "lubieszyn/pozostale-adresy",
+  "town": "Lubieszyn",
+  "street": "pozostałe adresy",
+  "files": [
+   {
+    "path": "lubieszyn/pozostale-adresy.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/afrodyty",
+  "town": "Mierzyn",
+  "street": "Afrodyty",
+  "files": [
+   {
+    "path": "mierzyn/afrodyty.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/akacjowa",
+  "town": "Mierzyn",
+  "street": "Akacjowa",
+  "files": [
+   {
+    "path": "mierzyn/akacjowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/aksamitna",
+  "town": "Mierzyn",
+  "street": "Aksamitna",
+  "files": [
+   {
+    "path": "mierzyn/aksamitna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/alicji",
+  "town": "Mierzyn",
+  "street": "Alicji",
+  "files": [
+   {
+    "path": "mierzyn/alicji.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/amaltei",
+  "town": "Mierzyn",
+  "street": "Amaltei",
+  "files": [
+   {
+    "path": "mierzyn/amaltei.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/archeologiczna",
+  "town": "Mierzyn",
+  "street": "Archeologiczna",
+  "files": [
+   {
+    "path": "mierzyn/archeologiczna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/artemidy",
+  "town": "Mierzyn",
+  "street": "Artemidy",
+  "files": [
+   {
+    "path": "mierzyn/artemidy.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/bajkowa",
+  "town": "Mierzyn",
+  "street": "Bajkowa",
+  "files": [
+   {
+    "path": "mierzyn/bajkowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/bakaliowa",
+  "town": "Mierzyn",
+  "street": "Bakaliowa",
+  "files": [
+   {
+    "path": "mierzyn/bakaliowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/barwna",
+  "town": "Mierzyn",
+  "street": "Barwna",
+  "files": [
+   {
+    "path": "mierzyn/barwna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/basniowa",
+  "town": "Mierzyn",
+  "street": "Baśniowa",
+  "files": [
+   {
+    "path": "mierzyn/basniowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/bobrow",
+  "town": "Mierzyn",
+  "street": "Bobrów",
+  "files": [
+   {
+    "path": "mierzyn/bobrow.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/brzozowa",
+  "town": "Mierzyn",
+  "street": "Brzozowa",
+  "files": [
+   {
+    "path": "mierzyn/brzozowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/cedrowa",
+  "town": "Mierzyn",
+  "street": "Cedrowa",
+  "files": [
+   {
+    "path": "mierzyn/cedrowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/cisowa",
+  "town": "Mierzyn",
+  "street": "Cisowa",
+  "files": [
+   {
+    "path": "mierzyn/cisowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/czeremchowa",
+  "town": "Mierzyn",
+  "street": "Czeremchowa",
+  "files": [
+   {
+    "path": "mierzyn/czeremchowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/demeter",
+  "town": "Mierzyn",
+  "street": "Demeter",
+  "files": [
+   {
+    "path": "mierzyn/demeter.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/dereniowa",
+  "town": "Mierzyn",
+  "street": "Dereniowa",
+  "files": [
+   {
+    "path": "mierzyn/dereniowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/dluga",
+  "town": "Mierzyn",
+  "street": "Długa",
+  "files": [
+   {
+    "path": "mierzyn/dluga.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   },
+   {
+    "path": "mierzyn/dluga/20-20_wyjatki-20a-20b-20c-20d-20e-20f-20g-20h-20i.ics",
+    "from": "20",
+    "to": "20",
+    "exceptions": "20a;20b;20c;20d;20e;20f;20g;20h;20i"
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/ekologiczna",
+  "town": "Mierzyn",
+  "street": "Ekologiczna",
+  "files": [
+   {
+    "path": "mierzyn/ekologiczna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/elzbiety",
+  "town": "Mierzyn",
+  "street": "Elżbiety",
+  "files": [
+   {
+    "path": "mierzyn/elzbiety.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/epokowa",
+  "town": "Mierzyn",
+  "street": "Epokowa",
+  "files": [
+   {
+    "path": "mierzyn/epokowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/europejska",
+  "town": "Mierzyn",
+  "street": "Europejska",
+  "files": [
+   {
+    "path": "mierzyn/europejska.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/gabriela",
+  "town": "Mierzyn",
+  "street": "Gabriela",
+  "files": [
+   {
+    "path": "mierzyn/gabriela.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/genewska",
+  "town": "Mierzyn",
+  "street": "Genewska",
+  "files": [
+   {
+    "path": "mierzyn/genewska.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/gerarda",
+  "town": "Mierzyn",
+  "street": "Gerarda",
+  "files": [
+   {
+    "path": "mierzyn/gerarda.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/grabowa",
+  "town": "Mierzyn",
+  "street": "Grabowa",
+  "files": [
+   {
+    "path": "mierzyn/grabowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/grafitowa",
+  "town": "Mierzyn",
+  "street": "Grafitowa",
+  "files": [
+   {
+    "path": "mierzyn/grafitowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/gronowska",
+  "town": "Mierzyn",
+  "street": "Gronowska",
+  "files": [
+   {
+    "path": "mierzyn/gronowska.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/gwiezdna",
+  "town": "Mierzyn",
+  "street": "Gwiezdna",
+  "files": [
+   {
+    "path": "mierzyn/gwiezdna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/herkulesa",
+  "town": "Mierzyn",
+  "street": "Herkulesa",
+  "files": [
+   {
+    "path": "mierzyn/herkulesa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/hermesa",
+  "town": "Mierzyn",
+  "street": "Hermesa",
+  "files": [
+   {
+    "path": "mierzyn/hermesa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   },
+   {
+    "path": "mierzyn/hermesa/2-6.ics",
+    "from": "2",
+    "to": "6",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/historyczna",
+  "town": "Mierzyn",
+  "street": "Historyczna",
+  "files": [
+   {
+    "path": "mierzyn/historyczna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/horyzontalna",
+  "town": "Mierzyn",
+  "street": "Horyzontalna",
+  "files": [
+   {
+    "path": "mierzyn/horyzontalna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/izydy",
+  "town": "Mierzyn",
+  "street": "Izydy",
+  "files": [
+   {
+    "path": "mierzyn/izydy.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/jagny",
+  "town": "Mierzyn",
+  "street": "Jagny",
+  "files": [
+   {
+    "path": "mierzyn/jagny.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/jakuba",
+  "town": "Mierzyn",
+  "street": "Jakuba",
+  "files": [
+   {
+    "path": "mierzyn/jakuba.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/jarzebinowa",
+  "town": "Mierzyn",
+  "street": "Jarzębinowa",
+  "files": [
+   {
+    "path": "mierzyn/jarzebinowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/jerzego",
+  "town": "Mierzyn",
+  "street": "Jerzego",
+  "files": [
+   {
+    "path": "mierzyn/jerzego.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/jolanty",
+  "town": "Mierzyn",
+  "street": "Jolanty",
+  "files": [
+   {
+    "path": "mierzyn/jolanty.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/kaliny",
+  "town": "Mierzyn",
+  "street": "Kaliny",
+  "files": [
+   {
+    "path": "mierzyn/kaliny.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/kameralna",
+  "town": "Mierzyn",
+  "street": "Kameralna",
+  "files": [
+   {
+    "path": "mierzyn/kameralna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/kamienna",
+  "town": "Mierzyn",
+  "street": "Kamienna",
+  "files": [
+   {
+    "path": "mierzyn/kamienna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/klonowa",
+  "town": "Mierzyn",
+  "street": "Klonowa",
+  "files": [
+   {
+    "path": "mierzyn/klonowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/kokosowa",
+  "town": "Mierzyn",
+  "street": "Kokosowa",
+  "files": [
+   {
+    "path": "mierzyn/kokosowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/kolorowa",
+  "town": "Mierzyn",
+  "street": "Kolorowa",
+  "files": [
+   {
+    "path": "mierzyn/kolorowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/komercyjna",
+  "town": "Mierzyn",
+  "street": "Komercyjna",
+  "files": [
+   {
+    "path": "mierzyn/komercyjna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/krzemienna",
+  "town": "Mierzyn",
+  "street": "Krzemienna",
+  "files": [
+   {
+    "path": "mierzyn/krzemienna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/krzywa",
+  "town": "Mierzyn",
+  "street": "Krzywa",
+  "files": [
+   {
+    "path": "mierzyn/krzywa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/ksiezycowa",
+  "town": "Mierzyn",
+  "street": "Księżycowa",
+  "files": [
+   {
+    "path": "mierzyn/ksiezycowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/leszczynowa",
+  "town": "Mierzyn",
+  "street": "Leszczynowa",
+  "files": [
+   {
+    "path": "mierzyn/leszczynowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/leszka",
+  "town": "Mierzyn",
+  "street": "Leszka",
+  "files": [
+   {
+    "path": "mierzyn/leszka.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/lubczykowa",
+  "town": "Mierzyn",
+  "street": "Lubczykowa",
+  "files": [
+   {
+    "path": "mierzyn/lubczykowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/lubieszynska",
+  "town": "Mierzyn",
+  "street": "Lubieszyńska",
+  "files": [
+   {
+    "path": "mierzyn/lubieszynska.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/lukasinskiego",
+  "town": "Mierzyn",
+  "street": "Łukasińskiego",
+  "files": [
+   {
+    "path": "mierzyn/lukasinskiego.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/luzycka",
+  "town": "Mierzyn",
+  "street": "Łużycka",
+  "files": [
+   {
+    "path": "mierzyn/luzycka.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/macieja",
+  "town": "Mierzyn",
+  "street": "Macieja",
+  "files": [
+   {
+    "path": "mierzyn/macieja.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/majowa",
+  "town": "Mierzyn",
+  "street": "Majowa",
+  "files": [
+   {
+    "path": "mierzyn/majowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/malownicza",
+  "town": "Mierzyn",
+  "street": "Malownicza",
+  "files": [
+   {
+    "path": "mierzyn/malownicza.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/marcepanowa",
+  "town": "Mierzyn",
+  "street": "Marcepanowa",
+  "files": [
+   {
+    "path": "mierzyn/marcepanowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/margaretki",
+  "town": "Mierzyn",
+  "street": "Margaretki",
+  "files": [
+   {
+    "path": "mierzyn/margaretki.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/mierzynska",
+  "town": "Mierzyn",
+  "street": "Mierzyńska",
+  "files": [
+   {
+    "path": "mierzyn/mierzynska.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/mila",
+  "town": "Mierzyn",
+  "street": "Miła",
+  "files": [
+   {
+    "path": "mierzyn/mila.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/milenijna",
+  "town": "Mierzyn",
+  "street": "Milenijna",
+  "files": [
+   {
+    "path": "mierzyn/milenijna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/mileny",
+  "town": "Mierzyn",
+  "street": "Mileny",
+  "files": [
+   {
+    "path": "mierzyn/mileny.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/mirtowa",
+  "town": "Mierzyn",
+  "street": "Mirtowa",
+  "files": [
+   {
+    "path": "mierzyn/mirtowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/modrzewiowa",
+  "town": "Mierzyn",
+  "street": "Modrzewiowa",
+  "files": [
+   {
+    "path": "mierzyn/modrzewiowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/morenowa",
+  "town": "Mierzyn",
+  "street": "Morenowa",
+  "files": [
+   {
+    "path": "mierzyn/morenowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/morska",
+  "town": "Mierzyn",
+  "street": "Morska",
+  "files": [
+   {
+    "path": "mierzyn/morska.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/na-olimpie",
+  "town": "Mierzyn",
+  "street": "Na Olimpie",
+  "files": [
+   {
+    "path": "mierzyn/na-olimpie.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/nad-stobnica",
+  "town": "Mierzyn",
+  "street": "Nad Stobnicą",
+  "files": [
+   {
+    "path": "mierzyn/nad-stobnica.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/nasienna",
+  "town": "Mierzyn",
+  "street": "Nasienna",
+  "files": [
+   {
+    "path": "mierzyn/nasienna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/natalii",
+  "town": "Mierzyn",
+  "street": "Natalii",
+  "files": [
+   {
+    "path": "mierzyn/natalii.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/niezapominajki",
+  "town": "Mierzyn",
+  "street": "Niezapominajki",
+  "files": [
+   {
+    "path": "mierzyn/niezapominajki.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/ogrodowa",
+  "town": "Mierzyn",
+  "street": "Ogrodowa",
+  "files": [
+   {
+    "path": "mierzyn/ogrodowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/orfeusza",
+  "town": "Mierzyn",
+  "street": "Orfeusza",
+  "files": [
+   {
+    "path": "mierzyn/orfeusza.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/os-nad-stawem",
+  "town": "Mierzyn",
+  "street": "Os.Nad Stawem",
+  "files": [
+   {
+    "path": "mierzyn/os-nad-stawem.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/osiedle-pod-lipami",
+  "town": "Mierzyn",
+  "street": "Osiedle Pod Lipami",
+  "files": [
+   {
+    "path": "mierzyn/osiedle-pod-lipami.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/osiedle-sloneczne-ogrody",
+  "town": "Mierzyn",
+  "street": "Osiedle Słoneczne Ogrody",
+  "files": [
+   {
+    "path": "mierzyn/osiedle-sloneczne-ogrody.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/ozdobna",
+  "town": "Mierzyn",
+  "street": "Ozdobna",
+  "files": [
+   {
+    "path": "mierzyn/ozdobna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/pauliny",
+  "town": "Mierzyn",
+  "street": "Pauliny",
+  "files": [
+   {
+    "path": "mierzyn/pauliny.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/pawla",
+  "town": "Mierzyn",
+  "street": "Pawła",
+  "files": [
+   {
+    "path": "mierzyn/pawla.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/piotra",
+  "town": "Mierzyn",
+  "street": "Piotra",
+  "files": [
+   {
+    "path": "mierzyn/piotra.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/podgorna",
+  "town": "Mierzyn",
+  "street": "Podgórna",
+  "files": [
+   {
+    "path": "mierzyn/podgorna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/podmiejska",
+  "town": "Mierzyn",
+  "street": "Podmiejska",
+  "files": [
+   {
+    "path": "mierzyn/podmiejska.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/polna",
+  "town": "Mierzyn",
+  "street": "Polna",
+  "files": [
+   {
+    "path": "mierzyn/polna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/poprzeczna",
+  "town": "Mierzyn",
+  "street": "Poprzeczna",
+  "files": [
+   {
+    "path": "mierzyn/poprzeczna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/poranna",
+  "town": "Mierzyn",
+  "street": "Poranna",
+  "files": [
+   {
+    "path": "mierzyn/poranna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/posejdona",
+  "town": "Mierzyn",
+  "street": "Posejdona",
+  "files": [
+   {
+    "path": "mierzyn/posejdona.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/promienista",
+  "town": "Mierzyn",
+  "street": "Promienista",
+  "files": [
+   {
+    "path": "mierzyn/promienista.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/prosta",
+  "town": "Mierzyn",
+  "street": "Prosta",
+  "files": [
+   {
+    "path": "mierzyn/prosta.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/prostopadla",
+  "town": "Mierzyn",
+  "street": "Prostopadła",
+  "files": [
+   {
+    "path": "mierzyn/prostopadla.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/przyrodnicza",
+  "town": "Mierzyn",
+  "street": "Przyrodnicza",
+  "files": [
+   {
+    "path": "mierzyn/przyrodnicza.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/radosna",
+  "town": "Mierzyn",
+  "street": "Radosna",
+  "files": [
+   {
+    "path": "mierzyn/radosna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/rolnicza",
+  "town": "Mierzyn",
+  "street": "Rolnicza",
+  "files": [
+   {
+    "path": "mierzyn/rolnicza.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/romanska",
+  "town": "Mierzyn",
+  "street": "Romańska",
+  "files": [
+   {
+    "path": "mierzyn/romanska.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/rusalki",
+  "town": "Mierzyn",
+  "street": "Rusałki",
+  "files": [
+   {
+    "path": "mierzyn/rusalki.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/ryszarda",
+  "town": "Mierzyn",
+  "street": "Ryszarda",
+  "files": [
+   {
+    "path": "mierzyn/ryszarda.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/seleny",
+  "town": "Mierzyn",
+  "street": "Seleny",
+  "files": [
+   {
+    "path": "mierzyn/seleny.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/sezamkowa",
+  "town": "Mierzyn",
+  "street": "Sezamkowa",
+  "files": [
+   {
+    "path": "mierzyn/sezamkowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/sliczna",
+  "town": "Mierzyn",
+  "street": "Śliczna",
+  "files": [
+   {
+    "path": "mierzyn/sliczna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/sloneczna",
+  "town": "Mierzyn",
+  "street": "Słoneczna",
+  "files": [
+   {
+    "path": "mierzyn/sloneczna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/slowianska",
+  "town": "Mierzyn",
+  "street": "Słowiańska",
+  "files": [
+   {
+    "path": "mierzyn/slowianska.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/sosnowa",
+  "town": "Mierzyn",
+  "street": "Sosnowa",
+  "files": [
+   {
+    "path": "mierzyn/sosnowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/spoldzielcow",
+  "town": "Mierzyn",
+  "street": "Spółdzielców",
+  "files": [
+   {
+    "path": "mierzyn/spoldzielcow.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/swierkowa",
+  "town": "Mierzyn",
+  "street": "Świerkowa",
+  "files": [
+   {
+    "path": "mierzyn/swierkowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/tamaryszkowa",
+  "town": "Mierzyn",
+  "street": "Tamaryszkowa",
+  "files": [
+   {
+    "path": "mierzyn/tamaryszkowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/tarniny",
+  "town": "Mierzyn",
+  "street": "Tarniny",
+  "files": [
+   {
+    "path": "mierzyn/tarniny.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/teczowa",
+  "town": "Mierzyn",
+  "street": "Tęczowa",
+  "files": [
+   {
+    "path": "mierzyn/teczowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/temidy",
+  "town": "Mierzyn",
+  "street": "Temidy",
+  "files": [
+   {
+    "path": "mierzyn/temidy.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/teresy",
+  "town": "Mierzyn",
+  "street": "Teresy",
+  "files": [
+   {
+    "path": "mierzyn/teresy.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/tomasza",
+  "town": "Mierzyn",
+  "street": "Tomasza",
+  "files": [
+   {
+    "path": "mierzyn/tomasza.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/topolowa",
+  "town": "Mierzyn",
+  "street": "Topolowa",
+  "files": [
+   {
+    "path": "mierzyn/topolowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   },
+   {
+    "path": "mierzyn/topolowa/6-12.ics",
+    "from": "6",
+    "to": "12",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/truskawkowa",
+  "town": "Mierzyn",
+  "street": "Truskawkowa",
+  "files": [
+   {
+    "path": "mierzyn/truskawkowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/tytusa",
+  "town": "Mierzyn",
+  "street": "Tytusa",
+  "files": [
+   {
+    "path": "mierzyn/tytusa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/waniliowa",
+  "town": "Mierzyn",
+  "street": "Waniliowa",
+  "files": [
+   {
+    "path": "mierzyn/waniliowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/waska",
+  "town": "Mierzyn",
+  "street": "Wąska",
+  "files": [
+   {
+    "path": "mierzyn/waska.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/wedrowna",
+  "town": "Mierzyn",
+  "street": "Wędrowna",
+  "files": [
+   {
+    "path": "mierzyn/wedrowna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/welecka",
+  "town": "Mierzyn",
+  "street": "Welecka",
+  "files": [
+   {
+    "path": "mierzyn/welecka.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/wenecka",
+  "town": "Mierzyn",
+  "street": "Wenecka",
+  "files": [
+   {
+    "path": "mierzyn/wenecka.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/wenus",
+  "town": "Mierzyn",
+  "street": "Wenus",
+  "files": [
+   {
+    "path": "mierzyn/wenus.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/wesola",
+  "town": "Mierzyn",
+  "street": "Wesoła",
+  "files": [
+   {
+    "path": "mierzyn/wesola.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/wiatraczna",
+  "town": "Mierzyn",
+  "street": "Wiatraczna",
+  "files": [
+   {
+    "path": "mierzyn/wiatraczna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/wichrowa",
+  "town": "Mierzyn",
+  "street": "Wichrowa",
+  "files": [
+   {
+    "path": "mierzyn/wichrowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   },
+   {
+    "path": "mierzyn/wichrowa/1-22.ics",
+    "from": "1",
+    "to": "22",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/widokowa",
+  "town": "Mierzyn",
+  "street": "Widokowa",
+  "files": [
+   {
+    "path": "mierzyn/widokowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/wiedenska",
+  "town": "Mierzyn",
+  "street": "Wiedeńska",
+  "files": [
+   {
+    "path": "mierzyn/wiedenska.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/wiejska",
+  "town": "Mierzyn",
+  "street": "Wiejska",
+  "files": [
+   {
+    "path": "mierzyn/wiejska.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/wierzbowa",
+  "town": "Mierzyn",
+  "street": "Wierzbowa",
+  "files": [
+   {
+    "path": "mierzyn/wierzbowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/wspaniala",
+  "town": "Mierzyn",
+  "street": "Wspaniała",
+  "files": [
+   {
+    "path": "mierzyn/wspaniala.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/wspolna",
+  "town": "Mierzyn",
+  "street": "Wspólna",
+  "files": [
+   {
+    "path": "mierzyn/wspolna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/wykopaliskowa",
+  "town": "Mierzyn",
+  "street": "Wykopaliskowa",
+  "files": [
+   {
+    "path": "mierzyn/wykopaliskowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/za-wiatrakiem",
+  "town": "Mierzyn",
+  "street": "Za Wiatrakiem",
+  "files": [
+   {
+    "path": "mierzyn/za-wiatrakiem.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/zaciszna",
+  "town": "Mierzyn",
+  "street": "Zaciszna",
+  "files": [
+   {
+    "path": "mierzyn/zaciszna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/zakladowa",
+  "town": "Mierzyn",
+  "street": "Zakładowa",
+  "files": [
+   {
+    "path": "mierzyn/zakladowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/zeusa",
+  "town": "Mierzyn",
+  "street": "Zeusa",
+  "files": [
+   {
+    "path": "mierzyn/zeusa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/zgodna",
+  "town": "Mierzyn",
+  "street": "Zgodna",
+  "files": [
+   {
+    "path": "mierzyn/zgodna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/zrodlana",
+  "town": "Mierzyn",
+  "street": "Źródlana",
+  "files": [
+   {
+    "path": "mierzyn/zrodlana.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "mierzyn/zurawinowa",
+  "town": "Mierzyn",
+  "street": "Żurawinowa",
+  "files": [
+   {
+    "path": "mierzyn/zurawinowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "plochocin/pozostale-adresy",
+  "town": "Płochocin",
+  "street": "pozostałe adresy",
+  "files": [
+   {
+    "path": "plochocin/pozostale-adresy.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "redlica/bezowa",
+  "town": "Redlica",
+  "street": "Beżowa",
+  "files": [
+   {
+    "path": "redlica/bezowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "redlica/blekitna",
+  "town": "Redlica",
+  "street": "Błękitna",
+  "files": [
+   {
+    "path": "redlica/blekitna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "redlica/pozostale-adresy",
+  "town": "Redlica",
+  "street": "pozostałe adresy",
+  "files": [
+   {
+    "path": "redlica/pozostale-adresy.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "redlica/purpurowa",
+  "town": "Redlica",
+  "street": "Purpurowa",
+  "files": [
+   {
+    "path": "redlica/purpurowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "redlica/seledynowa",
+  "town": "Redlica",
+  "street": "Seledynowa",
+  "files": [
+   {
+    "path": "redlica/seledynowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "redlica/srebrna",
+  "town": "Redlica",
+  "street": "Srebrna",
+  "files": [
+   {
+    "path": "redlica/srebrna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "redlica/zielona",
+  "town": "Redlica",
+  "street": "Zielona",
+  "files": [
+   {
+    "path": "redlica/zielona.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "redlica/zielony-zakatek",
+  "town": "Redlica",
+  "street": "Zielony Zakątek",
+  "files": [
+   {
+    "path": "redlica/zielony-zakatek.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "rzedziny/pozostale-adresy",
+  "town": "Rzędziny",
+  "street": "pozostałe adresy",
+  "files": [
+   {
+    "path": "rzedziny/pozostale-adresy.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "skarbimierzyce/folwarczna",
+  "town": "Skarbimierzyce",
+  "street": "Folwarczna",
+  "files": [
+   {
+    "path": "skarbimierzyce/folwarczna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "skarbimierzyce/klubowa",
+  "town": "Skarbimierzyce",
+  "street": "Klubowa",
+  "files": [
+   {
+    "path": "skarbimierzyce/klubowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "skarbimierzyce/powiewna",
+  "town": "Skarbimierzyce",
+  "street": "Powiewna",
+  "files": [
+   {
+    "path": "skarbimierzyce/powiewna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "skarbimierzyce/pozostale-adresy",
+  "town": "Skarbimierzyce",
+  "street": "pozostałe adresy",
+  "files": [
+   {
+    "path": "skarbimierzyce/pozostale-adresy.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "skarbimierzyce/wiosenna",
+  "town": "Skarbimierzyce",
+  "street": "Wiosenna",
+  "files": [
+   {
+    "path": "skarbimierzyce/wiosenna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "slawoszewo/bursztynowa",
+  "town": "Sławoszewo",
+  "street": "Bursztynowa",
+  "files": [
+   {
+    "path": "slawoszewo/bursztynowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "slawoszewo/cicha",
+  "town": "Sławoszewo",
+  "street": "Cicha",
+  "files": [
+   {
+    "path": "slawoszewo/cicha.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "slawoszewo/gronowa",
+  "town": "Sławoszewo",
+  "street": "Gronowa",
+  "files": [
+   {
+    "path": "slawoszewo/gronowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "slawoszewo/heleny",
+  "town": "Sławoszewo",
+  "street": "Heleny",
+  "files": [
+   {
+    "path": "slawoszewo/heleny.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "slawoszewo/krysztalowa",
+  "town": "Sławoszewo",
+  "street": "Kryształowa",
+  "files": [
+   {
+    "path": "slawoszewo/krysztalowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "slawoszewo/opalowa",
+  "town": "Sławoszewo",
+  "street": "Opalowa",
+  "files": [
+   {
+    "path": "slawoszewo/opalowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "slawoszewo/rubinowa",
+  "town": "Sławoszewo",
+  "street": "Rubinowa",
+  "files": [
+   {
+    "path": "slawoszewo/rubinowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "slawoszewo/stergiosa",
+  "town": "Sławoszewo",
+  "street": "Stergiosa",
+  "files": [
+   {
+    "path": "slawoszewo/stergiosa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "slawoszewo/szmaragdowa",
+  "town": "Sławoszewo",
+  "street": "Szmaragdowa",
+  "files": [
+   {
+    "path": "slawoszewo/szmaragdowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "slawoszewo/zlota",
+  "town": "Sławoszewo",
+  "street": "Złota",
+  "files": [
+   {
+    "path": "slawoszewo/zlota.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "stolec/pozostale-adresy",
+  "town": "Stolec",
+  "street": "pozostałe adresy",
+  "files": [
+   {
+    "path": "stolec/pozostale-adresy.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wawelnica/kwitnacej-wisni",
+  "town": "Wąwelnica",
+  "street": "Kwitnącej Wiśni",
+  "files": [
+   {
+    "path": "wawelnica/kwitnacej-wisni.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wawelnica/magiczna",
+  "town": "Wąwelnica",
+  "street": "Magiczna",
+  "files": [
+   {
+    "path": "wawelnica/magiczna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wawelnica/malwiny",
+  "town": "Wąwelnica",
+  "street": "Malwiny",
+  "files": [
+   {
+    "path": "wawelnica/malwiny.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wawelnica/ognista",
+  "town": "Wąwelnica",
+  "street": "Ognista",
+  "files": [
+   {
+    "path": "wawelnica/ognista.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wawelnica/polnych-kwiatow",
+  "town": "Wąwelnica",
+  "street": "Polnych Kwiatów",
+  "files": [
+   {
+    "path": "wawelnica/polnych-kwiatow.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wawelnica/pozostale-adresy",
+  "town": "Wąwelnica",
+  "street": "pozostałe adresy",
+  "files": [
+   {
+    "path": "wawelnica/pozostale-adresy.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wawelnica/rodzinna",
+  "town": "Wąwelnica",
+  "street": "Rodzinna",
+  "files": [
+   {
+    "path": "wawelnica/rodzinna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wawelnica/wiosenny-sad",
+  "town": "Wąwelnica",
+  "street": "Wiosenny Sad",
+  "files": [
+   {
+    "path": "wawelnica/wiosenny-sad.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/agawy",
+  "town": "Wołczkowo",
+  "street": "Agawy",
+  "files": [
+   {
+    "path": "wolczkowo/agawy.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/agrestowa",
+  "town": "Wołczkowo",
+  "street": "Agrestowa",
+  "files": [
+   {
+    "path": "wolczkowo/agrestowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/arbuzowa",
+  "town": "Wołczkowo",
+  "street": "Arbuzowa",
+  "files": [
+   {
+    "path": "wolczkowo/arbuzowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/astrowa",
+  "town": "Wołczkowo",
+  "street": "Astrowa",
+  "files": [
+   {
+    "path": "wolczkowo/astrowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/babiego-lata",
+  "town": "Wołczkowo",
+  "street": "Babiego Lata",
+  "files": [
+   {
+    "path": "wolczkowo/babiego-lata.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/cytrynowa",
+  "town": "Wołczkowo",
+  "street": "Cytrynowa",
+  "files": [
+   {
+    "path": "wolczkowo/cytrynowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/czeresniowa",
+  "town": "Wołczkowo",
+  "street": "Czereśniowa",
+  "files": [
+   {
+    "path": "wolczkowo/czeresniowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/dzialkowa",
+  "town": "Wołczkowo",
+  "street": "Działkowa",
+  "files": [
+   {
+    "path": "wolczkowo/dzialkowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/forsycji",
+  "town": "Wołczkowo",
+  "street": "Forsycji",
+  "files": [
+   {
+    "path": "wolczkowo/forsycji.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/groszkowa",
+  "town": "Wołczkowo",
+  "street": "Groszkowa",
+  "files": [
+   {
+    "path": "wolczkowo/groszkowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/gruszkowa",
+  "town": "Wołczkowo",
+  "street": "Gruszkowa",
+  "files": [
+   {
+    "path": "wolczkowo/gruszkowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/jabloniowa",
+  "town": "Wołczkowo",
+  "street": "Jabłoniowa",
+  "files": [
+   {
+    "path": "wolczkowo/jabloniowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/jasna",
+  "town": "Wołczkowo",
+  "street": "Jasna",
+  "files": [
+   {
+    "path": "wolczkowo/jasna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/jesienna",
+  "town": "Wołczkowo",
+  "street": "Jesienna",
+  "files": [
+   {
+    "path": "wolczkowo/jesienna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/jutrzenki",
+  "town": "Wołczkowo",
+  "street": "Jutrzenki",
+  "files": [
+   {
+    "path": "wolczkowo/jutrzenki.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/kalinowa",
+  "town": "Wołczkowo",
+  "street": "Kalinowa",
+  "files": [
+   {
+    "path": "wolczkowo/kalinowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/krotka",
+  "town": "Wołczkowo",
+  "street": "Krótka",
+  "files": [
+   {
+    "path": "wolczkowo/krotka.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/kwiatowa",
+  "town": "Wołczkowo",
+  "street": "Kwiatowa",
+  "files": [
+   {
+    "path": "wolczkowo/kwiatowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/lakowa",
+  "town": "Wołczkowo",
+  "street": "Łąkowa",
+  "files": [
+   {
+    "path": "wolczkowo/lakowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/lanowa",
+  "town": "Wołczkowo",
+  "street": "Łanowa",
+  "files": [
+   {
+    "path": "wolczkowo/lanowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/lesna",
+  "town": "Wołczkowo",
+  "street": "Leśna",
+  "files": [
+   {
+    "path": "wolczkowo/lesna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/lesnych-jagod",
+  "town": "Wołczkowo",
+  "street": "Leśnych Jagód",
+  "files": [
+   {
+    "path": "wolczkowo/lesnych-jagod.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/letnia",
+  "town": "Wołczkowo",
+  "street": "Letnia",
+  "files": [
+   {
+    "path": "wolczkowo/letnia.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/liliowa",
+  "town": "Wołczkowo",
+  "street": "Liliowa",
+  "files": [
+   {
+    "path": "wolczkowo/liliowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/lipowa",
+  "town": "Wołczkowo",
+  "street": "Lipowa",
+  "files": [
+   {
+    "path": "wolczkowo/lipowa/1-133_wyjatki-2-8-10-12-14-16-18-20-22-24-26-28-36-38-40-44-46-48-50-52-54-57-58-59-61-62-63-64-66-68-73-74-75-76-82-84-86-90-92-94-96-98-100-104-106-108-110-114-116-118-120-126-128-130-132.ics",
+    "from": "1",
+    "to": "133",
+    "exceptions": "2;8;10;12;14;16;18;20;22;24;26;28;36;38;40;44;46;48;50;52;54;57;58;59;61;62;63;64;66;68;73;74;75;76;82;84;86;90;92;94;96;98;100;104;106;108;110;114;116;118;120;126;128;130;132"
+   },
+   {
+    "path": "wolczkowo/lipowa/2-134_wyjatki-3-5-7-9-11-13-15-17-19-21-23-25-27-29-33-35-37-39-41-45-49-51-53-55.ics",
+    "from": "2",
+    "to": "134",
+    "exceptions": "3;5;7;9;11;13;15;17;19;21;23;25;27;29;33;35;37;39;41;45;49;51;53;55"
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/macierzanki",
+  "town": "Wołczkowo",
+  "street": "Macierzanki",
+  "files": [
+   {
+    "path": "wolczkowo/macierzanki.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/magnolii",
+  "town": "Wołczkowo",
+  "street": "Magnolii",
+  "files": [
+   {
+    "path": "wolczkowo/magnolii.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/majowa",
+  "town": "Wołczkowo",
+  "street": "Majowa",
+  "files": [
+   {
+    "path": "wolczkowo/majowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/malinowa",
+  "town": "Wołczkowo",
+  "street": "Malinowa",
+  "files": [
+   {
+    "path": "wolczkowo/malinowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/mandarynkowa",
+  "town": "Wołczkowo",
+  "street": "Mandarynkowa",
+  "files": [
+   {
+    "path": "wolczkowo/mandarynkowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/morelowa",
+  "town": "Wołczkowo",
+  "street": "Morelowa",
+  "files": [
+   {
+    "path": "wolczkowo/morelowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/ogrodowa",
+  "town": "Wołczkowo",
+  "street": "Ogrodowa",
+  "files": [
+   {
+    "path": "wolczkowo/ogrodowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/owocowa",
+  "town": "Wołczkowo",
+  "street": "Owocowa",
+  "files": [
+   {
+    "path": "wolczkowo/owocowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/piaskowa",
+  "town": "Wołczkowo",
+  "street": "Piaskowa",
+  "files": [
+   {
+    "path": "wolczkowo/piaskowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/pistacjowa",
+  "town": "Wołczkowo",
+  "street": "Pistacjowa",
+  "files": [
+   {
+    "path": "wolczkowo/pistacjowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/pogodna",
+  "town": "Wołczkowo",
+  "street": "Pogodna",
+  "files": [
+   {
+    "path": "wolczkowo/pogodna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/polarna",
+  "town": "Wołczkowo",
+  "street": "Polarna",
+  "files": [
+   {
+    "path": "wolczkowo/polarna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/porzeczkowa",
+  "town": "Wołczkowo",
+  "street": "Porzeczkowa",
+  "files": [
+   {
+    "path": "wolczkowo/porzeczkowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/przedwiosnia",
+  "town": "Wołczkowo",
+  "street": "Przedwiośnia",
+  "files": [
+   {
+    "path": "wolczkowo/przedwiosnia.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/rozana",
+  "town": "Wołczkowo",
+  "street": "Różana",
+  "files": [
+   {
+    "path": "wolczkowo/rozana.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/siewna",
+  "town": "Wołczkowo",
+  "street": "Siewna",
+  "files": [
+   {
+    "path": "wolczkowo/siewna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/sloneczna",
+  "town": "Wołczkowo",
+  "street": "Słoneczna",
+  "files": [
+   {
+    "path": "wolczkowo/sloneczna.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/slonecznikowa",
+  "town": "Wołczkowo",
+  "street": "Słonecznikowa",
+  "files": [
+   {
+    "path": "wolczkowo/slonecznikowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/strumykowa",
+  "town": "Wołczkowo",
+  "street": "Strumykowa",
+  "files": [
+   {
+    "path": "wolczkowo/strumykowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/szarotki",
+  "town": "Wołczkowo",
+  "street": "Szarotki",
+  "files": [
+   {
+    "path": "wolczkowo/szarotki.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/winogronowa",
+  "town": "Wołczkowo",
+  "street": "Winogronowa",
+  "files": [
+   {
+    "path": "wolczkowo/winogronowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/wisniowa",
+  "town": "Wołczkowo",
+  "street": "Wiśniowa",
+  "files": [
+   {
+    "path": "wolczkowo/wisniowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/zielone-wzgorze",
+  "town": "Wołczkowo",
+  "street": "Zielone Wzgórze",
+  "files": [
+   {
+    "path": "wolczkowo/zielone-wzgorze.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ },
+ {
+  "id": "wolczkowo/zimowa",
+  "town": "Wołczkowo",
+  "street": "Zimowa",
+  "files": [
+   {
+    "path": "wolczkowo/zimowa.ics",
+    "from": "0",
+    "to": "0",
+    "exceptions": ""
+   }
+  ]
+ }
+]
