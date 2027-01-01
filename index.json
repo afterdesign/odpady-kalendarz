@@ -6,6 +6,7 @@
   "files": [
    {
     "path": "bezrzecze/aloesowa.ics",
+    "name": "Odpady Aloesowa (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -19,6 +20,7 @@
   "files": [
    {
     "path": "bezrzecze/ametystowa.ics",
+    "name": "Odpady Ametystowa (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -32,6 +34,7 @@
   "files": [
    {
     "path": "bezrzecze/anyzkowa.ics",
+    "name": "Odpady Anyżkowa (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -45,6 +48,7 @@
   "files": [
    {
     "path": "bezrzecze/azaliowa.ics",
+    "name": "Odpady Azaliowa (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -58,6 +62,7 @@
   "files": [
    {
     "path": "bezrzecze/bazyliowa.ics",
+    "name": "Odpady Bazyliowa (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -71,6 +76,7 @@
   "files": [
    {
     "path": "bezrzecze/berberysowa.ics",
+    "name": "Odpady Berberysowa (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -84,6 +90,7 @@
   "files": [
    {
     "path": "bezrzecze/bluszczowa.ics",
+    "name": "Odpady Bluszczowa (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -97,6 +104,7 @@
   "files": [
    {
     "path": "bezrzecze/brylantowa.ics",
+    "name": "Odpady Brylantowa (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -110,6 +118,7 @@
   "files": [
    {
     "path": "bezrzecze/bukszpanowa.ics",
+    "name": "Odpady Bukszpanowa (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -123,6 +132,7 @@
   "files": [
    {
     "path": "bezrzecze/cynamonowa.ics",
+    "name": "Odpady Cynamonowa (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -136,6 +146,7 @@
   "files": [
    {
     "path": "bezrzecze/diamentowa.ics",
+    "name": "Odpady Diamentowa (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -149,6 +160,7 @@
   "files": [
    {
     "path": "bezrzecze/drozdowa.ics",
+    "name": "Odpady Drozdowa (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -162,6 +174,7 @@
   "files": [
    {
     "path": "bezrzecze/dworska.ics",
+    "name": "Odpady Dworska (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -175,6 +188,7 @@
   "files": [
    {
     "path": "bezrzecze/gorna.ics",
+    "name": "Odpady Górna (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -188,6 +202,7 @@
   "files": [
    {
     "path": "bezrzecze/gozdzikowa.ics",
+    "name": "Odpady Goździkowa (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -201,6 +216,7 @@
   "files": [
    {
     "path": "bezrzecze/herbaciana.ics",
+    "name": "Odpady Herbaciana (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -214,6 +230,7 @@
   "files": [
    {
     "path": "bezrzecze/holenderska.ics",
+    "name": "Odpady Holenderska (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -227,6 +244,7 @@
   "files": [
    {
     "path": "bezrzecze/imbirowa.ics",
+    "name": "Odpady Imbirowa (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -240,6 +258,7 @@
   "files": [
    {
     "path": "bezrzecze/jaspisowa.ics",
+    "name": "Odpady Jaspisowa (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -253,6 +272,7 @@
   "files": [
    {
     "path": "bezrzecze/jesionowa.ics",
+    "name": "Odpady Jesionowa (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -266,6 +286,7 @@
   "files": [
    {
     "path": "bezrzecze/karmelowa.ics",
+    "name": "Odpady Karmelowa (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -279,6 +300,7 @@
   "files": [
    {
     "path": "bezrzecze/kminkowa.ics",
+    "name": "Odpady Kminkowa (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -292,6 +314,7 @@
   "files": [
    {
     "path": "bezrzecze/koralowa.ics",
+    "name": "Odpady Koralowa (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -305,6 +328,7 @@
   "files": [
    {
     "path": "bezrzecze/korzenna.ics",
+    "name": "Odpady Korzenna (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -318,6 +342,7 @@
   "files": [
    {
     "path": "bezrzecze/koscielna.ics",
+    "name": "Odpady Kościelna (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -331,6 +356,7 @@
   "files": [
    {
     "path": "bezrzecze/maciejki.ics",
+    "name": "Odpady Maciejki (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -344,6 +370,7 @@
   "files": [
    {
     "path": "bezrzecze/mahoniowa.ics",
+    "name": "Odpady Mahoniowa (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -357,6 +384,7 @@
   "files": [
    {
     "path": "bezrzecze/mietowa.ics",
+    "name": "Odpady Miętowa (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -370,6 +398,7 @@
   "files": [
    {
     "path": "bezrzecze/na-wzgorzu.ics",
+    "name": "Odpady Na Wzgórzu (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -383,6 +412,7 @@
   "files": [
    {
     "path": "bezrzecze/nad-ruczajem.ics",
+    "name": "Odpady Nad Ruczajem (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -396,6 +426,7 @@
   "files": [
    {
     "path": "bezrzecze/nastrojowa.ics",
+    "name": "Odpady Nastrojowa (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -409,6 +440,7 @@
   "files": [
    {
     "path": "bezrzecze/nowolesna.ics",
+    "name": "Odpady Nowoleśna (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -422,6 +454,7 @@
   "files": [
    {
     "path": "bezrzecze/nowowiejska.ics",
+    "name": "Odpady Nowowiejska (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -435,6 +468,7 @@
   "files": [
    {
     "path": "bezrzecze/osiedle-lesne.ics",
+    "name": "Odpady Osiedle Leśne (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -448,6 +482,7 @@
   "files": [
    {
     "path": "bezrzecze/panska.ics",
+    "name": "Odpady Pańska (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -461,6 +496,7 @@
   "files": [
    {
     "path": "bezrzecze/parkowa.ics",
+    "name": "Odpady Parkowa (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -474,6 +510,7 @@
   "files": [
    {
     "path": "bezrzecze/perlowa.ics",
+    "name": "Odpady Perłowa (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -487,6 +524,7 @@
   "files": [
    {
     "path": "bezrzecze/platynowa.ics",
+    "name": "Odpady Platynowa (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -500,6 +538,7 @@
   "files": [
    {
     "path": "bezrzecze/podlesna.ics",
+    "name": "Odpady Podleśna (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -513,6 +552,7 @@
   "files": [
    {
     "path": "bezrzecze/promienna.ics",
+    "name": "Odpady Promienna (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -526,6 +566,7 @@
   "files": [
    {
     "path": "bezrzecze/rajska.ics",
+    "name": "Odpady Rajska (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -539,6 +580,7 @@
   "files": [
    {
     "path": "bezrzecze/sosnowa.ics",
+    "name": "Odpady Sosnowa (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -552,6 +594,7 @@
   "files": [
    {
     "path": "bezrzecze/spokojna.ics",
+    "name": "Odpady Spokojna (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -565,6 +608,7 @@
   "files": [
    {
     "path": "bezrzecze/starowiejska.ics",
+    "name": "Odpady Starowiejska (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -578,6 +622,7 @@
   "files": [
    {
     "path": "bezrzecze/szafirowa.ics",
+    "name": "Odpady Szafirowa (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -591,6 +636,7 @@
   "files": [
    {
     "path": "bezrzecze/szkolna.ics",
+    "name": "Odpady Szkolna (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -604,6 +650,7 @@
   "files": [
    {
     "path": "bezrzecze/tymiankowa.ics",
+    "name": "Odpady Tymiankowa (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -617,6 +664,7 @@
   "files": [
    {
     "path": "bezrzecze/urocza.ics",
+    "name": "Odpady Urocza (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -630,6 +678,7 @@
   "files": [
    {
     "path": "bezrzecze/wilanowska.ics",
+    "name": "Odpady Wilanowska (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -643,6 +692,7 @@
   "files": [
    {
     "path": "bezrzecze/willowa.ics",
+    "name": "Odpady Willowa (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -656,6 +706,7 @@
   "files": [
    {
     "path": "bezrzecze/wronia.ics",
+    "name": "Odpady Wronia (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -669,6 +720,7 @@
   "files": [
    {
     "path": "bezrzecze/zasciankowa.ics",
+    "name": "Odpady Zaściankowa (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -682,6 +734,7 @@
   "files": [
    {
     "path": "bezrzecze/ziolowa.ics",
+    "name": "Odpady Ziołowa (Bezrzecze)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -695,6 +748,7 @@
   "files": [
    {
     "path": "buk/cicha-oaza.ics",
+    "name": "Odpady Cicha Oaza (Buk)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -708,6 +762,7 @@
   "files": [
    {
     "path": "buk/czarnego-bzu.ics",
+    "name": "Odpady Czarnego Bzu (Buk)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -721,6 +776,7 @@
   "files": [
    {
     "path": "buk/lesne-wzgorze.ics",
+    "name": "Odpady Leśne Wzgórze (Buk)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -734,6 +790,7 @@
   "files": [
    {
     "path": "buk/lesne-zacisze.ics",
+    "name": "Odpady Leśne Zacisze (Buk)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -747,6 +804,7 @@
   "files": [
    {
     "path": "buk/pozostale-adresy.ics",
+    "name": "Odpady pozostałe adresy (Buk)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -760,6 +818,7 @@
   "files": [
    {
     "path": "buk/przylesna.ics",
+    "name": "Odpady Przyleśna (Buk)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -773,6 +832,7 @@
   "files": [
    {
     "path": "buk/romantyczna.ics",
+    "name": "Odpady Romantyczna (Buk)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -786,6 +846,7 @@
   "files": [
    {
     "path": "buk/zielona-polana.ics",
+    "name": "Odpady Zielona Polana (Buk)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -799,6 +860,7 @@
   "files": [
    {
     "path": "dobra/bananowa.ics",
+    "name": "Odpady Bananowa (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -812,6 +874,7 @@
   "files": [
    {
     "path": "dobra/bialej-brzozy.ics",
+    "name": "Odpady Białej Brzozy (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -825,6 +888,7 @@
   "files": [
    {
     "path": "dobra/biedronki.ics",
+    "name": "Odpady Biedronki (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -838,6 +902,7 @@
   "files": [
    {
     "path": "dobra/borowikowa.ics",
+    "name": "Odpady Borowikowa (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -851,6 +916,7 @@
   "files": [
    {
     "path": "dobra/borowkowa.ics",
+    "name": "Odpady Borówkowa (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -864,6 +930,7 @@
   "files": [
    {
     "path": "dobra/bukowa.ics",
+    "name": "Odpady Bukowa (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -877,6 +944,7 @@
   "files": [
    {
     "path": "dobra/cesarska.ics",
+    "name": "Odpady Cesarska (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -890,6 +958,7 @@
   "files": [
    {
     "path": "dobra/chabrowa.ics",
+    "name": "Odpady Chabrowa (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -903,6 +972,7 @@
   "files": [
    {
     "path": "dobra/cykady.ics",
+    "name": "Odpady Cykady (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -916,6 +986,7 @@
   "files": [
    {
     "path": "dobra/cyprysowa.ics",
+    "name": "Odpady Cyprysowa (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -929,6 +1000,7 @@
   "files": [
    {
     "path": "dobra/czajki.ics",
+    "name": "Odpady Czajki (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -942,6 +1014,7 @@
   "files": [
    {
     "path": "dobra/daglezji.ics",
+    "name": "Odpady Daglezji (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -955,6 +1028,7 @@
   "files": [
    {
     "path": "dobra/daktylowa.ics",
+    "name": "Odpady Daktylowa (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -968,6 +1042,7 @@
   "files": [
    {
     "path": "dobra/debowa.ics",
+    "name": "Odpady Dębowa (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -981,6 +1056,7 @@
   "files": [
    {
     "path": "dobra/dereszowa.ics",
+    "name": "Odpady Dereszowa (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -994,6 +1070,7 @@
   "files": [
    {
     "path": "dobra/derkacza.ics",
+    "name": "Odpady Derkacza (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1007,6 +1084,7 @@
   "files": [
    {
     "path": "dobra/dobrawki.ics",
+    "name": "Odpady Dobrawki (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1020,6 +1098,7 @@
   "files": [
    {
     "path": "dobra/dolina-mgiel.ics",
+    "name": "Odpady Dolina Mgieł (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1033,6 +1112,7 @@
   "files": [
    {
     "path": "dobra/fantazja.ics",
+    "name": "Odpady Fantazja (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1046,6 +1126,7 @@
   "files": [
    {
     "path": "dobra/frezjowa.ics",
+    "name": "Odpady Frezjowa (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1059,12 +1140,14 @@
   "files": [
    {
     "path": "dobra/graniczna.ics",
+    "name": "Odpady Graniczna (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
    },
    {
     "path": "dobra/graniczna/23-55.ics",
+    "name": "Odpady Graniczna 23-55 (Dobra)",
     "from": "23",
     "to": "55",
     "exceptions": ""
@@ -1078,6 +1161,7 @@
   "files": [
    {
     "path": "dobra/hebanowa.ics",
+    "name": "Odpady Hebanowa (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1091,6 +1175,7 @@
   "files": [
    {
     "path": "dobra/husarska.ics",
+    "name": "Odpady Husarska (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1104,6 +1189,7 @@
   "files": [
    {
     "path": "dobra/iglasta.ics",
+    "name": "Odpady Iglasta (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1117,12 +1203,14 @@
   "files": [
    {
     "path": "dobra/jagodowa.ics",
+    "name": "Odpady Jagodowa (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
    },
    {
     "path": "dobra/jagodowa/13-34.ics",
+    "name": "Odpady Jagodowa 13-34 (Dobra)",
     "from": "13",
     "to": "34",
     "exceptions": ""
@@ -1136,6 +1224,7 @@
   "files": [
    {
     "path": "dobra/jasminowa.ics",
+    "name": "Odpady Jaśminowa (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1149,6 +1238,7 @@
   "files": [
    {
     "path": "dobra/jaworowa.ics",
+    "name": "Odpady Jaworowa (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1162,6 +1252,7 @@
   "files": [
    {
     "path": "dobra/jezdziecka.ics",
+    "name": "Odpady Jeździecka (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1175,6 +1266,7 @@
   "files": [
    {
     "path": "dobra/jodlowa.ics",
+    "name": "Odpady Jodłowa (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1188,6 +1280,7 @@
   "files": [
    {
     "path": "dobra/kaczencowa.ics",
+    "name": "Odpady Kaczeńcowa (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1201,6 +1294,7 @@
   "files": [
    {
     "path": "dobra/kameliowa.ics",
+    "name": "Odpady Kameliowa (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1214,6 +1308,7 @@
   "files": [
    {
     "path": "dobra/karmazynowa.ics",
+    "name": "Odpady Karmazynowa (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1227,6 +1322,7 @@
   "files": [
    {
     "path": "dobra/karpacka.ics",
+    "name": "Odpady Karpacka (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1240,6 +1336,7 @@
   "files": [
    {
     "path": "dobra/kasztanowa.ics",
+    "name": "Odpady Kasztanowa (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1253,6 +1350,7 @@
   "files": [
    {
     "path": "dobra/klasztorna.ics",
+    "name": "Odpady Klasztorna (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1266,6 +1364,7 @@
   "files": [
    {
     "path": "dobra/konwaliowa.ics",
+    "name": "Odpady Konwaliowa (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1279,6 +1378,7 @@
   "files": [
    {
     "path": "dobra/kosodrzewiny.ics",
+    "name": "Odpady Kosodrzewiny (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1292,6 +1392,7 @@
   "files": [
    {
     "path": "dobra/krajobrazowa.ics",
+    "name": "Odpady Krajobrazowa (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1305,6 +1406,7 @@
   "files": [
    {
     "path": "dobra/lawendowa.ics",
+    "name": "Odpady Lawendowa (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1318,6 +1420,7 @@
   "files": [
    {
     "path": "dobra/lazurowa.ics",
+    "name": "Odpady Lazurowa (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1331,6 +1434,7 @@
   "files": [
    {
     "path": "dobra/limonkowa.ics",
+    "name": "Odpady Limonkowa (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1344,6 +1448,7 @@
   "files": [
    {
     "path": "dobra/migdalowa.ics",
+    "name": "Odpady Migdałowa (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1357,6 +1462,7 @@
   "files": [
    {
     "path": "dobra/na-stoku.ics",
+    "name": "Odpady Na Stoku (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1370,6 +1476,7 @@
   "files": [
    {
     "path": "dobra/nagietkowa.ics",
+    "name": "Odpady Nagietkowa (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1383,6 +1490,7 @@
   "files": [
    {
     "path": "dobra/okrezna.ics",
+    "name": "Odpady Okrężna (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1396,6 +1504,7 @@
   "files": [
    {
     "path": "dobra/oliwkowa.ics",
+    "name": "Odpady Oliwkowa (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1409,6 +1518,7 @@
   "files": [
    {
     "path": "dobra/orzechowa.ics",
+    "name": "Odpady Orzechowa (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1422,6 +1532,7 @@
   "files": [
    {
     "path": "dobra/paproci.ics",
+    "name": "Odpady Paproci (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1435,6 +1546,7 @@
   "files": [
    {
     "path": "dobra/piesza.ics",
+    "name": "Odpady Piesza (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1448,6 +1560,7 @@
   "files": [
    {
     "path": "dobra/platanowa.ics",
+    "name": "Odpady Platanowa (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1461,6 +1574,7 @@
   "files": [
    {
     "path": "dobra/plenerowa.ics",
+    "name": "Odpady Plenerowa (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1474,6 +1588,7 @@
   "files": [
    {
     "path": "dobra/pod-lasem.ics",
+    "name": "Odpady Pod Lasem (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1487,6 +1602,7 @@
   "files": [
    {
     "path": "dobra/pod-sosnami.ics",
+    "name": "Odpady Pod Sosnami (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1500,6 +1616,7 @@
   "files": [
    {
     "path": "dobra/poetycka.ics",
+    "name": "Odpady Poetycka (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1513,6 +1630,7 @@
   "files": [
    {
     "path": "dobra/porcelanowa.ics",
+    "name": "Odpady Porcelanowa (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1526,6 +1644,7 @@
   "files": [
    {
     "path": "dobra/poziomkowa.ics",
+    "name": "Odpady Poziomkowa (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1539,6 +1658,7 @@
   "files": [
    {
     "path": "dobra/pozostale-adresy.ics",
+    "name": "Odpady pozostałe adresy (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1552,6 +1672,7 @@
   "files": [
    {
     "path": "dobra/projektowa.ics",
+    "name": "Odpady Projektowa (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1565,6 +1686,7 @@
   "files": [
    {
     "path": "dobra/przyjazna.ics",
+    "name": "Odpady Przyjazna (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1578,6 +1700,7 @@
   "files": [
    {
     "path": "dobra/przyjemna.ics",
+    "name": "Odpady Przyjemna (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1591,6 +1714,7 @@
   "files": [
    {
     "path": "dobra/przytulna.ics",
+    "name": "Odpady Przytulna (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1604,6 +1728,7 @@
   "files": [
    {
     "path": "dobra/rajskiego-ogrodu.ics",
+    "name": "Odpady Rajskiego Ogrodu (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1617,6 +1742,7 @@
   "files": [
    {
     "path": "dobra/rozy-wiatrow.ics",
+    "name": "Odpady Róży Wiatrów (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1630,6 +1756,7 @@
   "files": [
    {
     "path": "dobra/rudawki.ics",
+    "name": "Odpady Rudawki (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1643,6 +1770,7 @@
   "files": [
    {
     "path": "dobra/rycerska.ics",
+    "name": "Odpady Rycerska (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1656,6 +1784,7 @@
   "files": [
    {
     "path": "dobra/rzekotki.ics",
+    "name": "Odpady Rzekotki (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1669,6 +1798,7 @@
   "files": [
    {
     "path": "dobra/salamandry.ics",
+    "name": "Odpady Salamandry (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1682,6 +1812,7 @@
   "files": [
    {
     "path": "dobra/sasankowa.ics",
+    "name": "Odpady Sasankowa (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1695,6 +1826,7 @@
   "files": [
    {
     "path": "dobra/sekwojowa.ics",
+    "name": "Odpady Sekwojowa (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1708,6 +1840,7 @@
   "files": [
    {
     "path": "dobra/sloneczna-dolina.ics",
+    "name": "Odpady Słoneczna Dolina (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1721,6 +1854,7 @@
   "files": [
    {
     "path": "dobra/spacerowa.ics",
+    "name": "Odpady Spacerowa (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1734,6 +1868,7 @@
   "files": [
    {
     "path": "dobra/spelnionych-marzen.ics",
+    "name": "Odpady Spełnionych Marzeń (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1747,6 +1882,7 @@
   "files": [
    {
     "path": "dobra/sportowa.ics",
+    "name": "Odpady Sportowa (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1760,6 +1896,7 @@
   "files": [
    {
     "path": "dobra/stokrotki.ics",
+    "name": "Odpady Stokrotki (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1773,6 +1910,7 @@
   "files": [
    {
     "path": "dobra/storczykowa.ics",
+    "name": "Odpady Storczykowa (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1786,6 +1924,7 @@
   "files": [
    {
     "path": "dobra/szafranowa.ics",
+    "name": "Odpady Szafranowa (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1799,6 +1938,7 @@
   "files": [
    {
     "path": "dobra/szczecinska.ics",
+    "name": "Odpady Szczecińska (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1812,6 +1952,7 @@
   "files": [
    {
     "path": "dobra/szczesliwa.ics",
+    "name": "Odpady Szczęśliwa (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1825,6 +1966,7 @@
   "files": [
    {
     "path": "dobra/traszki.ics",
+    "name": "Odpady Traszki (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1838,6 +1980,7 @@
   "files": [
    {
     "path": "dobra/trzcinowa.ics",
+    "name": "Odpady Trzcinowa (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1851,6 +1994,7 @@
   "files": [
    {
     "path": "dobra/tulipanowa.ics",
+    "name": "Odpady Tulipanowa (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1864,6 +2008,7 @@
   "files": [
    {
     "path": "dobra/turkusowa.ics",
+    "name": "Odpady Turkusowa (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1877,6 +2022,7 @@
   "files": [
    {
     "path": "dobra/ulanska.ics",
+    "name": "Odpady Ułańska (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1890,6 +2036,7 @@
   "files": [
    {
     "path": "dobra/wazki.ics",
+    "name": "Odpady Ważki (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1903,6 +2050,7 @@
   "files": [
    {
     "path": "dobra/wichrowe-wzgorze.ics",
+    "name": "Odpady Wichrowe Wzgórze (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1916,6 +2064,7 @@
   "files": [
    {
     "path": "dobra/widok.ics",
+    "name": "Odpady Widok (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1929,6 +2078,7 @@
   "files": [
    {
     "path": "dobra/wiklinowa.ics",
+    "name": "Odpady Wiklinowa (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1942,6 +2092,7 @@
   "files": [
    {
     "path": "dobra/zagajnikowa.ics",
+    "name": "Odpady Zagajnikowa (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1955,6 +2106,7 @@
   "files": [
    {
     "path": "dobra/zagrodowa.ics",
+    "name": "Odpady Zagrodowa (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1968,6 +2120,7 @@
   "files": [
    {
     "path": "dobra/zakatek.ics",
+    "name": "Odpady Zakątek (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1981,6 +2134,7 @@
   "files": [
    {
     "path": "dobra/zielona-dolina.ics",
+    "name": "Odpady Zielona Dolina (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -1994,6 +2148,7 @@
   "files": [
    {
     "path": "dobra/zielona-gorka.ics",
+    "name": "Odpady Zielona Górka (Dobra)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2007,6 +2162,7 @@
   "files": [
    {
     "path": "doluje/antylopy.ics",
+    "name": "Odpady Antylopy (Dołuje)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2020,6 +2176,7 @@
   "files": [
    {
     "path": "doluje/blawatkowa.ics",
+    "name": "Odpady Bławatkowa (Dołuje)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2033,6 +2190,7 @@
   "files": [
    {
     "path": "doluje/bociana.ics",
+    "name": "Odpady Bociana (Dołuje)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2046,6 +2204,7 @@
   "files": [
    {
     "path": "doluje/bratkowa.ics",
+    "name": "Odpady Bratkowa (Dołuje)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2059,6 +2218,7 @@
   "files": [
    {
     "path": "doluje/brzoskwiniowa.ics",
+    "name": "Odpady Brzoskwiniowa (Dołuje)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2072,6 +2232,7 @@
   "files": [
    {
     "path": "doluje/daniela.ics",
+    "name": "Odpady Daniela (Dołuje)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2085,6 +2246,7 @@
   "files": [
    {
     "path": "doluje/feniksa.ics",
+    "name": "Odpady Feniksa (Dołuje)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2098,6 +2260,7 @@
   "files": [
    {
     "path": "doluje/fiolkowa.ics",
+    "name": "Odpady Fiołkowa (Dołuje)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2111,6 +2274,7 @@
   "files": [
    {
     "path": "doluje/geparda.ics",
+    "name": "Odpady Geparda (Dołuje)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2124,12 +2288,14 @@
   "files": [
    {
     "path": "doluje/golebia.ics",
+    "name": "Odpady Gołebia (Dołuje)",
     "from": "0",
     "to": "0",
     "exceptions": ""
    },
    {
     "path": "doluje/golebia/1-36.ics",
+    "name": "Odpady Gołebia 1-36 (Dołuje)",
     "from": "1",
     "to": "36",
     "exceptions": ""
@@ -2143,6 +2309,7 @@
   "files": [
    {
     "path": "doluje/gronostajowa.ics",
+    "name": "Odpady Gronostajowa (Dołuje)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2156,6 +2323,7 @@
   "files": [
    {
     "path": "doluje/irysowa.ics",
+    "name": "Odpady Irysowa (Dołuje)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2169,6 +2337,7 @@
   "files": [
    {
     "path": "doluje/jaguara.ics",
+    "name": "Odpady Jaguara (Dołuje)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2182,6 +2351,7 @@
   "files": [
    {
     "path": "doluje/jesienny-sad.ics",
+    "name": "Odpady Jesienny Sad (Dołuje)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2195,6 +2365,7 @@
   "files": [
    {
     "path": "doluje/jezowa.ics",
+    "name": "Odpady Jeżowa (Dołuje)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2208,6 +2379,7 @@
   "files": [
    {
     "path": "doluje/kolibra.ics",
+    "name": "Odpady Kolibra (Dołuje)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2221,6 +2393,7 @@
   "files": [
    {
     "path": "doluje/krokusowa.ics",
+    "name": "Odpady Krokusowa (Dołuje)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2234,6 +2407,7 @@
   "files": [
    {
     "path": "doluje/kwitnacy-sad.ics",
+    "name": "Odpady Kwitnący Sad (Dołuje)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2247,6 +2421,7 @@
   "files": [
    {
     "path": "doluje/lisia.ics",
+    "name": "Odpady Lisia (Dołuje)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2260,6 +2435,7 @@
   "files": [
    {
     "path": "doluje/losiowa.ics",
+    "name": "Odpady Łosiowa (Dołuje)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2273,6 +2449,7 @@
   "files": [
    {
     "path": "doluje/makowa.ics",
+    "name": "Odpady Makowa (Dołuje)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2286,6 +2463,7 @@
   "files": [
    {
     "path": "doluje/malwowa.ics",
+    "name": "Odpady Malwowa (Dołuje)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2299,6 +2477,7 @@
   "files": [
    {
     "path": "doluje/norki.ics",
+    "name": "Odpady Norki (Dołuje)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2312,6 +2491,7 @@
   "files": [
    {
     "path": "doluje/perkoza.ics",
+    "name": "Odpady Perkoza (Dołuje)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2325,6 +2505,7 @@
   "files": [
    {
     "path": "doluje/piekna.ics",
+    "name": "Odpady Piękna (Dołuje)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2338,6 +2519,7 @@
   "files": [
    {
     "path": "doluje/piekny-sad.ics",
+    "name": "Odpady Piękny Sad (Dołuje)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2351,6 +2533,7 @@
   "files": [
    {
     "path": "doluje/rumiankowa.ics",
+    "name": "Odpady Rumiankowa (Dołuje)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2364,6 +2547,7 @@
   "files": [
    {
     "path": "doluje/rysiowa.ics",
+    "name": "Odpady Rysiowa (Dołuje)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2377,6 +2561,7 @@
   "files": [
    {
     "path": "doluje/sarnia.ics",
+    "name": "Odpady Sarnia (Dołuje)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2390,6 +2575,7 @@
   "files": [
    {
     "path": "doluje/sloneczny-sad.ics",
+    "name": "Odpady Słoneczny Sad (Dołuje)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2403,6 +2589,7 @@
   "files": [
    {
     "path": "doluje/sobolowa.ics",
+    "name": "Odpady Sobolowa (Dołuje)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2416,6 +2603,7 @@
   "files": [
    {
     "path": "doluje/swistaka.ics",
+    "name": "Odpady Świstaka (Dołuje)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2429,6 +2617,7 @@
   "files": [
    {
     "path": "doluje/tarpana.ics",
+    "name": "Odpady Tarpana (Dołuje)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2442,6 +2631,7 @@
   "files": [
    {
     "path": "doluje/tura.ics",
+    "name": "Odpady Tura (Dołuje)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2455,6 +2645,7 @@
   "files": [
    {
     "path": "doluje/tygrysia.ics",
+    "name": "Odpady Tygrysia (Dołuje)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2468,6 +2659,7 @@
   "files": [
    {
     "path": "doluje/wiewiorcza.ics",
+    "name": "Odpady Wiewiórcza (Dołuje)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2481,6 +2673,7 @@
   "files": [
    {
     "path": "doluje/wilcza.ics",
+    "name": "Odpady Wilcza (Dołuje)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2494,6 +2687,7 @@
   "files": [
    {
     "path": "doluje/wisniowy-sad.ics",
+    "name": "Odpady Wiśniowy Sad (Dołuje)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2507,6 +2701,7 @@
   "files": [
    {
     "path": "doluje/wrzosowa.ics",
+    "name": "Odpady Wrzosowa (Dołuje)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2520,6 +2715,7 @@
   "files": [
    {
     "path": "doluje/zebry.ics",
+    "name": "Odpady Zebry (Dołuje)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2533,6 +2729,7 @@
   "files": [
    {
     "path": "doluje/zimowy-sad.ics",
+    "name": "Odpady Zimowy Sad (Dołuje)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2546,6 +2743,7 @@
   "files": [
    {
     "path": "doluje/zubrza.ics",
+    "name": "Odpady Żubrza (Dołuje)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2559,6 +2757,7 @@
   "files": [
    {
     "path": "grzepnica/agatowa.ics",
+    "name": "Odpady Agatowa (Grzepnica)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2572,6 +2771,7 @@
   "files": [
    {
     "path": "grzepnica/alabastrowa.ics",
+    "name": "Odpady Alabastrowa (Grzepnica)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2585,6 +2785,7 @@
   "files": [
    {
     "path": "grzepnica/cyrkoniowa.ics",
+    "name": "Odpady Cyrkoniowa (Grzepnica)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2598,6 +2799,7 @@
   "files": [
    {
     "path": "grzepnica/granitowa.ics",
+    "name": "Odpady Granitowa (Grzepnica)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2611,6 +2813,7 @@
   "files": [
    {
     "path": "grzepnica/kwiat-jabloni.ics",
+    "name": "Odpady Kwiat Jabłoni (Grzepnica)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2624,6 +2827,7 @@
   "files": [
    {
     "path": "grzepnica/kwiat-lotosu.ics",
+    "name": "Odpady Kwiat Lotosu (Grzepnica)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2637,6 +2841,7 @@
   "files": [
    {
     "path": "grzepnica/malachitowa.ics",
+    "name": "Odpady Malachitowa (Grzepnica)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2650,6 +2855,7 @@
   "files": [
    {
     "path": "grzepnica/onyksowa.ics",
+    "name": "Odpady Onyksowa (Grzepnica)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2663,6 +2869,7 @@
   "files": [
    {
     "path": "grzepnica/pozostale-adresy.ics",
+    "name": "Odpady pozostałe adresy (Grzepnica)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2676,6 +2883,7 @@
   "files": [
    {
     "path": "grzepnica/rezydencka.ics",
+    "name": "Odpady Rezydencka (Grzepnica)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2689,6 +2897,7 @@
   "files": [
    {
     "path": "koscino/bazanta.ics",
+    "name": "Odpady Bażanta (Kościno)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2702,6 +2911,7 @@
   "files": [
    {
     "path": "koscino/bielika.ics",
+    "name": "Odpady Bielika (Kościno)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2715,6 +2925,7 @@
   "files": [
    {
     "path": "koscino/czapli.ics",
+    "name": "Odpady Czapli (Kościno)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2728,6 +2939,7 @@
   "files": [
    {
     "path": "koscino/drozda.ics",
+    "name": "Odpady Drozda (Kościno)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2741,6 +2953,7 @@
   "files": [
    {
     "path": "koscino/kormorana.ics",
+    "name": "Odpady Kormorana (Kościno)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2754,6 +2967,7 @@
   "files": [
    {
     "path": "koscino/koscino.ics",
+    "name": "Odpady Kościno (Kościno)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2767,6 +2981,7 @@
   "files": [
    {
     "path": "koscino/kruka.ics",
+    "name": "Odpady Kruka (Kościno)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2780,6 +2995,7 @@
   "files": [
    {
     "path": "koscino/labedzia.ics",
+    "name": "Odpady Łabędzia (Kościno)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2793,6 +3009,7 @@
   "files": [
    {
     "path": "koscino/pozostale-adresy.ics",
+    "name": "Odpady pozostałe adresy (Kościno)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2806,6 +3023,7 @@
   "files": [
    {
     "path": "koscino/rajskiego-ptaka.ics",
+    "name": "Odpady Rajskiego Ptaka (Kościno)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2819,6 +3037,7 @@
   "files": [
    {
     "path": "koscino/sojki.ics",
+    "name": "Odpady Sójki (Kościno)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2832,6 +3051,7 @@
   "files": [
    {
     "path": "koscino/sowy.ics",
+    "name": "Odpady Sowy (Kościno)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2845,6 +3065,7 @@
   "files": [
    {
     "path": "koscino/sroki.ics",
+    "name": "Odpady Sroki (Kościno)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2858,6 +3079,7 @@
   "files": [
    {
     "path": "koscino/zieby.ics",
+    "name": "Odpady Zięby (Kościno)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2871,6 +3093,7 @@
   "files": [
    {
     "path": "koscino/zurawia.ics",
+    "name": "Odpady Żurawia (Kościno)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2884,6 +3107,7 @@
   "files": [
    {
     "path": "legi/modra.ics",
+    "name": "Odpady Modra (Łęgi)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2897,6 +3121,7 @@
   "files": [
    {
     "path": "legi/na-swidwie.ics",
+    "name": "Odpady Na Świdwie (Łęgi)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2910,6 +3135,7 @@
   "files": [
    {
     "path": "legi/polnocna.ics",
+    "name": "Odpady Północna (Łęgi)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2923,6 +3149,7 @@
   "files": [
    {
     "path": "legi/pomaranczowa.ics",
+    "name": "Odpady Pomarańczowa (Łęgi)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2936,6 +3163,7 @@
   "files": [
    {
     "path": "legi/wschodnia.ics",
+    "name": "Odpady Wschodnia (Łęgi)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2949,6 +3177,7 @@
   "files": [
    {
     "path": "legi/zachodnia.ics",
+    "name": "Odpady Zachodnia (Łęgi)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2962,6 +3191,7 @@
   "files": [
    {
     "path": "lubieszyn/pozostale-adresy.ics",
+    "name": "Odpady pozostałe adresy (Lubieszyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2975,6 +3205,7 @@
   "files": [
    {
     "path": "mierzyn/afrodyty.ics",
+    "name": "Odpady Afrodyty (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -2988,6 +3219,7 @@
   "files": [
    {
     "path": "mierzyn/akacjowa.ics",
+    "name": "Odpady Akacjowa (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3001,6 +3233,7 @@
   "files": [
    {
     "path": "mierzyn/aksamitna.ics",
+    "name": "Odpady Aksamitna (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3014,6 +3247,7 @@
   "files": [
    {
     "path": "mierzyn/alicji.ics",
+    "name": "Odpady Alicji (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3027,6 +3261,7 @@
   "files": [
    {
     "path": "mierzyn/amaltei.ics",
+    "name": "Odpady Amaltei (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3040,6 +3275,7 @@
   "files": [
    {
     "path": "mierzyn/archeologiczna.ics",
+    "name": "Odpady Archeologiczna (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3053,6 +3289,7 @@
   "files": [
    {
     "path": "mierzyn/artemidy.ics",
+    "name": "Odpady Artemidy (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3066,6 +3303,7 @@
   "files": [
    {
     "path": "mierzyn/bajkowa.ics",
+    "name": "Odpady Bajkowa (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3079,6 +3317,7 @@
   "files": [
    {
     "path": "mierzyn/bakaliowa.ics",
+    "name": "Odpady Bakaliowa (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3092,6 +3331,7 @@
   "files": [
    {
     "path": "mierzyn/barwna.ics",
+    "name": "Odpady Barwna (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3105,6 +3345,7 @@
   "files": [
    {
     "path": "mierzyn/basniowa.ics",
+    "name": "Odpady Baśniowa (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3118,6 +3359,7 @@
   "files": [
    {
     "path": "mierzyn/bobrow.ics",
+    "name": "Odpady Bobrów (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3131,6 +3373,7 @@
   "files": [
    {
     "path": "mierzyn/brzozowa.ics",
+    "name": "Odpady Brzozowa (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3144,6 +3387,7 @@
   "files": [
    {
     "path": "mierzyn/cedrowa.ics",
+    "name": "Odpady Cedrowa (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3157,6 +3401,7 @@
   "files": [
    {
     "path": "mierzyn/cisowa.ics",
+    "name": "Odpady Cisowa (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3170,6 +3415,7 @@
   "files": [
    {
     "path": "mierzyn/czeremchowa.ics",
+    "name": "Odpady Czeremchowa (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3183,6 +3429,7 @@
   "files": [
    {
     "path": "mierzyn/demeter.ics",
+    "name": "Odpady Demeter (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3196,6 +3443,7 @@
   "files": [
    {
     "path": "mierzyn/dereniowa.ics",
+    "name": "Odpady Dereniowa (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3209,12 +3457,14 @@
   "files": [
    {
     "path": "mierzyn/dluga.ics",
+    "name": "Odpady Długa (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
    },
    {
     "path": "mierzyn/dluga/20-20_wyjatki-20a-20b-20c-20d-20e-20f-20g-20h-20i.ics",
+    "name": "Odpady Długa 20 z wyjątkami (Mierzyn)",
     "from": "20",
     "to": "20",
     "exceptions": "20a;20b;20c;20d;20e;20f;20g;20h;20i"
@@ -3228,6 +3478,7 @@
   "files": [
    {
     "path": "mierzyn/ekologiczna.ics",
+    "name": "Odpady Ekologiczna (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3241,6 +3492,7 @@
   "files": [
    {
     "path": "mierzyn/elzbiety.ics",
+    "name": "Odpady Elżbiety (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3254,6 +3506,7 @@
   "files": [
    {
     "path": "mierzyn/epokowa.ics",
+    "name": "Odpady Epokowa (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3267,6 +3520,7 @@
   "files": [
    {
     "path": "mierzyn/europejska.ics",
+    "name": "Odpady Europejska (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3280,6 +3534,7 @@
   "files": [
    {
     "path": "mierzyn/gabriela.ics",
+    "name": "Odpady Gabriela (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3293,6 +3548,7 @@
   "files": [
    {
     "path": "mierzyn/genewska.ics",
+    "name": "Odpady Genewska (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3306,6 +3562,7 @@
   "files": [
    {
     "path": "mierzyn/gerarda.ics",
+    "name": "Odpady Gerarda (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3319,6 +3576,7 @@
   "files": [
    {
     "path": "mierzyn/grabowa.ics",
+    "name": "Odpady Grabowa (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3332,6 +3590,7 @@
   "files": [
    {
     "path": "mierzyn/grafitowa.ics",
+    "name": "Odpady Grafitowa (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3345,6 +3604,7 @@
   "files": [
    {
     "path": "mierzyn/gronowska.ics",
+    "name": "Odpady Gronowska (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3358,6 +3618,7 @@
   "files": [
    {
     "path": "mierzyn/gwiezdna.ics",
+    "name": "Odpady Gwiezdna (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3371,6 +3632,7 @@
   "files": [
    {
     "path": "mierzyn/herkulesa.ics",
+    "name": "Odpady Herkulesa (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3384,12 +3646,14 @@
   "files": [
    {
     "path": "mierzyn/hermesa.ics",
+    "name": "Odpady Hermesa (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
    },
    {
     "path": "mierzyn/hermesa/2-6.ics",
+    "name": "Odpady Hermesa 2-6 (Mierzyn)",
     "from": "2",
     "to": "6",
     "exceptions": ""
@@ -3403,6 +3667,7 @@
   "files": [
    {
     "path": "mierzyn/historyczna.ics",
+    "name": "Odpady Historyczna (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3416,6 +3681,7 @@
   "files": [
    {
     "path": "mierzyn/horyzontalna.ics",
+    "name": "Odpady Horyzontalna (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3429,6 +3695,7 @@
   "files": [
    {
     "path": "mierzyn/izydy.ics",
+    "name": "Odpady Izydy (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3442,6 +3709,7 @@
   "files": [
    {
     "path": "mierzyn/jagny.ics",
+    "name": "Odpady Jagny (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3455,6 +3723,7 @@
   "files": [
    {
     "path": "mierzyn/jakuba.ics",
+    "name": "Odpady Jakuba (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3468,6 +3737,7 @@
   "files": [
    {
     "path": "mierzyn/jarzebinowa.ics",
+    "name": "Odpady Jarzębinowa (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3481,6 +3751,7 @@
   "files": [
    {
     "path": "mierzyn/jerzego.ics",
+    "name": "Odpady Jerzego (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3494,6 +3765,7 @@
   "files": [
    {
     "path": "mierzyn/jolanty.ics",
+    "name": "Odpady Jolanty (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3507,6 +3779,7 @@
   "files": [
    {
     "path": "mierzyn/kaliny.ics",
+    "name": "Odpady Kaliny (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3520,6 +3793,7 @@
   "files": [
    {
     "path": "mierzyn/kameralna.ics",
+    "name": "Odpady Kameralna (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3533,6 +3807,7 @@
   "files": [
    {
     "path": "mierzyn/kamienna.ics",
+    "name": "Odpady Kamienna (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3546,6 +3821,7 @@
   "files": [
    {
     "path": "mierzyn/klonowa.ics",
+    "name": "Odpady Klonowa (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3559,6 +3835,7 @@
   "files": [
    {
     "path": "mierzyn/kokosowa.ics",
+    "name": "Odpady Kokosowa (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3572,6 +3849,7 @@
   "files": [
    {
     "path": "mierzyn/kolorowa.ics",
+    "name": "Odpady Kolorowa (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3585,6 +3863,7 @@
   "files": [
    {
     "path": "mierzyn/komercyjna.ics",
+    "name": "Odpady Komercyjna (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3598,6 +3877,7 @@
   "files": [
    {
     "path": "mierzyn/krzemienna.ics",
+    "name": "Odpady Krzemienna (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3611,6 +3891,7 @@
   "files": [
    {
     "path": "mierzyn/krzywa.ics",
+    "name": "Odpady Krzywa (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3624,6 +3905,7 @@
   "files": [
    {
     "path": "mierzyn/ksiezycowa.ics",
+    "name": "Odpady Księżycowa (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3637,6 +3919,7 @@
   "files": [
    {
     "path": "mierzyn/leszczynowa.ics",
+    "name": "Odpady Leszczynowa (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3650,6 +3933,7 @@
   "files": [
    {
     "path": "mierzyn/leszka.ics",
+    "name": "Odpady Leszka (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3663,6 +3947,7 @@
   "files": [
    {
     "path": "mierzyn/lubczykowa.ics",
+    "name": "Odpady Lubczykowa (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3676,6 +3961,7 @@
   "files": [
    {
     "path": "mierzyn/lubieszynska.ics",
+    "name": "Odpady Lubieszyńska (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3689,6 +3975,7 @@
   "files": [
    {
     "path": "mierzyn/lukasinskiego.ics",
+    "name": "Odpady Łukasińskiego (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3702,6 +3989,7 @@
   "files": [
    {
     "path": "mierzyn/luzycka.ics",
+    "name": "Odpady Łużycka (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3715,6 +4003,7 @@
   "files": [
    {
     "path": "mierzyn/macieja.ics",
+    "name": "Odpady Macieja (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3728,6 +4017,7 @@
   "files": [
    {
     "path": "mierzyn/majowa.ics",
+    "name": "Odpady Majowa (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3741,6 +4031,7 @@
   "files": [
    {
     "path": "mierzyn/malownicza.ics",
+    "name": "Odpady Malownicza (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3754,6 +4045,7 @@
   "files": [
    {
     "path": "mierzyn/marcepanowa.ics",
+    "name": "Odpady Marcepanowa (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3767,6 +4059,7 @@
   "files": [
    {
     "path": "mierzyn/margaretki.ics",
+    "name": "Odpady Margaretki (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3780,6 +4073,7 @@
   "files": [
    {
     "path": "mierzyn/mierzynska.ics",
+    "name": "Odpady Mierzyńska (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3793,6 +4087,7 @@
   "files": [
    {
     "path": "mierzyn/mila.ics",
+    "name": "Odpady Miła (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3806,6 +4101,7 @@
   "files": [
    {
     "path": "mierzyn/milenijna.ics",
+    "name": "Odpady Milenijna (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3819,6 +4115,7 @@
   "files": [
    {
     "path": "mierzyn/mileny.ics",
+    "name": "Odpady Mileny (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3832,6 +4129,7 @@
   "files": [
    {
     "path": "mierzyn/mirtowa.ics",
+    "name": "Odpady Mirtowa (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3845,6 +4143,7 @@
   "files": [
    {
     "path": "mierzyn/modrzewiowa.ics",
+    "name": "Odpady Modrzewiowa (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3858,6 +4157,7 @@
   "files": [
    {
     "path": "mierzyn/morenowa.ics",
+    "name": "Odpady Morenowa (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3871,6 +4171,7 @@
   "files": [
    {
     "path": "mierzyn/morska.ics",
+    "name": "Odpady Morska (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3884,6 +4185,7 @@
   "files": [
    {
     "path": "mierzyn/na-olimpie.ics",
+    "name": "Odpady Na Olimpie (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3897,6 +4199,7 @@
   "files": [
    {
     "path": "mierzyn/nad-stobnica.ics",
+    "name": "Odpady Nad Stobnicą (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3910,6 +4213,7 @@
   "files": [
    {
     "path": "mierzyn/nasienna.ics",
+    "name": "Odpady Nasienna (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3923,6 +4227,7 @@
   "files": [
    {
     "path": "mierzyn/natalii.ics",
+    "name": "Odpady Natalii (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3936,6 +4241,7 @@
   "files": [
    {
     "path": "mierzyn/niezapominajki.ics",
+    "name": "Odpady Niezapominajki (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3949,6 +4255,7 @@
   "files": [
    {
     "path": "mierzyn/ogrodowa.ics",
+    "name": "Odpady Ogrodowa (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3962,6 +4269,7 @@
   "files": [
    {
     "path": "mierzyn/orfeusza.ics",
+    "name": "Odpady Orfeusza (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3975,6 +4283,7 @@
   "files": [
    {
     "path": "mierzyn/os-nad-stawem.ics",
+    "name": "Odpady Os.Nad Stawem (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -3988,6 +4297,7 @@
   "files": [
    {
     "path": "mierzyn/osiedle-pod-lipami.ics",
+    "name": "Odpady Osiedle Pod Lipami (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4001,6 +4311,7 @@
   "files": [
    {
     "path": "mierzyn/osiedle-sloneczne-ogrody.ics",
+    "name": "Odpady Osiedle Słoneczne Ogrody (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4014,6 +4325,7 @@
   "files": [
    {
     "path": "mierzyn/ozdobna.ics",
+    "name": "Odpady Ozdobna (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4027,6 +4339,7 @@
   "files": [
    {
     "path": "mierzyn/pauliny.ics",
+    "name": "Odpady Pauliny (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4040,6 +4353,7 @@
   "files": [
    {
     "path": "mierzyn/pawla.ics",
+    "name": "Odpady Pawła (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4053,6 +4367,7 @@
   "files": [
    {
     "path": "mierzyn/piotra.ics",
+    "name": "Odpady Piotra (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4066,6 +4381,7 @@
   "files": [
    {
     "path": "mierzyn/podgorna.ics",
+    "name": "Odpady Podgórna (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4079,6 +4395,7 @@
   "files": [
    {
     "path": "mierzyn/podmiejska.ics",
+    "name": "Odpady Podmiejska (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4092,6 +4409,7 @@
   "files": [
    {
     "path": "mierzyn/polna.ics",
+    "name": "Odpady Polna (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4105,6 +4423,7 @@
   "files": [
    {
     "path": "mierzyn/poprzeczna.ics",
+    "name": "Odpady Poprzeczna (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4118,6 +4437,7 @@
   "files": [
    {
     "path": "mierzyn/poranna.ics",
+    "name": "Odpady Poranna (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4131,6 +4451,7 @@
   "files": [
    {
     "path": "mierzyn/posejdona.ics",
+    "name": "Odpady Posejdona (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4144,6 +4465,7 @@
   "files": [
    {
     "path": "mierzyn/promienista.ics",
+    "name": "Odpady Promienista (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4157,6 +4479,7 @@
   "files": [
    {
     "path": "mierzyn/prosta.ics",
+    "name": "Odpady Prosta (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4170,6 +4493,7 @@
   "files": [
    {
     "path": "mierzyn/prostopadla.ics",
+    "name": "Odpady Prostopadła (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4183,6 +4507,7 @@
   "files": [
    {
     "path": "mierzyn/przyrodnicza.ics",
+    "name": "Odpady Przyrodnicza (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4196,6 +4521,7 @@
   "files": [
    {
     "path": "mierzyn/radosna.ics",
+    "name": "Odpady Radosna (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4209,6 +4535,7 @@
   "files": [
    {
     "path": "mierzyn/rolnicza.ics",
+    "name": "Odpady Rolnicza (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4222,6 +4549,7 @@
   "files": [
    {
     "path": "mierzyn/romanska.ics",
+    "name": "Odpady Romańska (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4235,6 +4563,7 @@
   "files": [
    {
     "path": "mierzyn/rusalki.ics",
+    "name": "Odpady Rusałki (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4248,6 +4577,7 @@
   "files": [
    {
     "path": "mierzyn/ryszarda.ics",
+    "name": "Odpady Ryszarda (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4261,6 +4591,7 @@
   "files": [
    {
     "path": "mierzyn/seleny.ics",
+    "name": "Odpady Seleny (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4274,6 +4605,7 @@
   "files": [
    {
     "path": "mierzyn/sezamkowa.ics",
+    "name": "Odpady Sezamkowa (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4287,6 +4619,7 @@
   "files": [
    {
     "path": "mierzyn/sliczna.ics",
+    "name": "Odpady Śliczna (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4300,6 +4633,7 @@
   "files": [
    {
     "path": "mierzyn/sloneczna.ics",
+    "name": "Odpady Słoneczna (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4313,6 +4647,7 @@
   "files": [
    {
     "path": "mierzyn/slowianska.ics",
+    "name": "Odpady Słowiańska (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4326,6 +4661,7 @@
   "files": [
    {
     "path": "mierzyn/sosnowa.ics",
+    "name": "Odpady Sosnowa (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4339,6 +4675,7 @@
   "files": [
    {
     "path": "mierzyn/spoldzielcow.ics",
+    "name": "Odpady Spółdzielców (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4352,6 +4689,7 @@
   "files": [
    {
     "path": "mierzyn/swierkowa.ics",
+    "name": "Odpady Świerkowa (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4365,6 +4703,7 @@
   "files": [
    {
     "path": "mierzyn/tamaryszkowa.ics",
+    "name": "Odpady Tamaryszkowa (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4378,6 +4717,7 @@
   "files": [
    {
     "path": "mierzyn/tarniny.ics",
+    "name": "Odpady Tarniny (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4391,6 +4731,7 @@
   "files": [
    {
     "path": "mierzyn/teczowa.ics",
+    "name": "Odpady Tęczowa (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4404,6 +4745,7 @@
   "files": [
    {
     "path": "mierzyn/temidy.ics",
+    "name": "Odpady Temidy (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4417,6 +4759,7 @@
   "files": [
    {
     "path": "mierzyn/teresy.ics",
+    "name": "Odpady Teresy (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4430,6 +4773,7 @@
   "files": [
    {
     "path": "mierzyn/tomasza.ics",
+    "name": "Odpady Tomasza (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4443,12 +4787,14 @@
   "files": [
    {
     "path": "mierzyn/topolowa.ics",
+    "name": "Odpady Topolowa (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
    },
    {
     "path": "mierzyn/topolowa/6-12.ics",
+    "name": "Odpady Topolowa 6-12 (Mierzyn)",
     "from": "6",
     "to": "12",
     "exceptions": ""
@@ -4462,6 +4808,7 @@
   "files": [
    {
     "path": "mierzyn/truskawkowa.ics",
+    "name": "Odpady Truskawkowa (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4475,6 +4822,7 @@
   "files": [
    {
     "path": "mierzyn/tytusa.ics",
+    "name": "Odpady Tytusa (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4488,6 +4836,7 @@
   "files": [
    {
     "path": "mierzyn/waniliowa.ics",
+    "name": "Odpady Waniliowa (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4501,6 +4850,7 @@
   "files": [
    {
     "path": "mierzyn/waska.ics",
+    "name": "Odpady Wąska (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4514,6 +4864,7 @@
   "files": [
    {
     "path": "mierzyn/wedrowna.ics",
+    "name": "Odpady Wędrowna (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4527,6 +4878,7 @@
   "files": [
    {
     "path": "mierzyn/welecka.ics",
+    "name": "Odpady Welecka (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4540,6 +4892,7 @@
   "files": [
    {
     "path": "mierzyn/wenecka.ics",
+    "name": "Odpady Wenecka (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4553,6 +4906,7 @@
   "files": [
    {
     "path": "mierzyn/wenus.ics",
+    "name": "Odpady Wenus (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4566,6 +4920,7 @@
   "files": [
    {
     "path": "mierzyn/wesola.ics",
+    "name": "Odpady Wesoła (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4579,6 +4934,7 @@
   "files": [
    {
     "path": "mierzyn/wiatraczna.ics",
+    "name": "Odpady Wiatraczna (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4592,12 +4948,14 @@
   "files": [
    {
     "path": "mierzyn/wichrowa.ics",
+    "name": "Odpady Wichrowa (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
    },
    {
     "path": "mierzyn/wichrowa/1-22.ics",
+    "name": "Odpady Wichrowa 1-22 (Mierzyn)",
     "from": "1",
     "to": "22",
     "exceptions": ""
@@ -4611,6 +4969,7 @@
   "files": [
    {
     "path": "mierzyn/widokowa.ics",
+    "name": "Odpady Widokowa (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4624,6 +4983,7 @@
   "files": [
    {
     "path": "mierzyn/wiedenska.ics",
+    "name": "Odpady Wiedeńska (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4637,6 +4997,7 @@
   "files": [
    {
     "path": "mierzyn/wiejska.ics",
+    "name": "Odpady Wiejska (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4650,6 +5011,7 @@
   "files": [
    {
     "path": "mierzyn/wierzbowa.ics",
+    "name": "Odpady Wierzbowa (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4663,6 +5025,7 @@
   "files": [
    {
     "path": "mierzyn/wspaniala.ics",
+    "name": "Odpady Wspaniała (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4676,6 +5039,7 @@
   "files": [
    {
     "path": "mierzyn/wspolna.ics",
+    "name": "Odpady Wspólna (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4689,6 +5053,7 @@
   "files": [
    {
     "path": "mierzyn/wykopaliskowa.ics",
+    "name": "Odpady Wykopaliskowa (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4702,6 +5067,7 @@
   "files": [
    {
     "path": "mierzyn/za-wiatrakiem.ics",
+    "name": "Odpady Za Wiatrakiem (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4715,6 +5081,7 @@
   "files": [
    {
     "path": "mierzyn/zaciszna.ics",
+    "name": "Odpady Zaciszna (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4728,6 +5095,7 @@
   "files": [
    {
     "path": "mierzyn/zakladowa.ics",
+    "name": "Odpady Zakładowa (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4741,6 +5109,7 @@
   "files": [
    {
     "path": "mierzyn/zeusa.ics",
+    "name": "Odpady Zeusa (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4754,6 +5123,7 @@
   "files": [
    {
     "path": "mierzyn/zgodna.ics",
+    "name": "Odpady Zgodna (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4767,6 +5137,7 @@
   "files": [
    {
     "path": "mierzyn/zrodlana.ics",
+    "name": "Odpady Źródlana (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4780,6 +5151,7 @@
   "files": [
    {
     "path": "mierzyn/zurawinowa.ics",
+    "name": "Odpady Żurawinowa (Mierzyn)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4793,6 +5165,7 @@
   "files": [
    {
     "path": "plochocin/pozostale-adresy.ics",
+    "name": "Odpady pozostałe adresy (Płochocin)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4806,6 +5179,7 @@
   "files": [
    {
     "path": "redlica/bezowa.ics",
+    "name": "Odpady Beżowa (Redlica)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4819,6 +5193,7 @@
   "files": [
    {
     "path": "redlica/blekitna.ics",
+    "name": "Odpady Błękitna (Redlica)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4832,6 +5207,7 @@
   "files": [
    {
     "path": "redlica/pozostale-adresy.ics",
+    "name": "Odpady pozostałe adresy (Redlica)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4845,6 +5221,7 @@
   "files": [
    {
     "path": "redlica/purpurowa.ics",
+    "name": "Odpady Purpurowa (Redlica)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4858,6 +5235,7 @@
   "files": [
    {
     "path": "redlica/seledynowa.ics",
+    "name": "Odpady Seledynowa (Redlica)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4871,6 +5249,7 @@
   "files": [
    {
     "path": "redlica/srebrna.ics",
+    "name": "Odpady Srebrna (Redlica)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4884,6 +5263,7 @@
   "files": [
    {
     "path": "redlica/zielona.ics",
+    "name": "Odpady Zielona (Redlica)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4897,6 +5277,7 @@
   "files": [
    {
     "path": "redlica/zielony-zakatek.ics",
+    "name": "Odpady Zielony Zakątek (Redlica)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4910,6 +5291,7 @@
   "files": [
    {
     "path": "rzedziny/pozostale-adresy.ics",
+    "name": "Odpady pozostałe adresy (Rzędziny)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4923,6 +5305,7 @@
   "files": [
    {
     "path": "skarbimierzyce/folwarczna.ics",
+    "name": "Odpady Folwarczna (Skarbimierzyce)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4936,6 +5319,7 @@
   "files": [
    {
     "path": "skarbimierzyce/klubowa.ics",
+    "name": "Odpady Klubowa (Skarbimierzyce)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4949,6 +5333,7 @@
   "files": [
    {
     "path": "skarbimierzyce/powiewna.ics",
+    "name": "Odpady Powiewna (Skarbimierzyce)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4962,6 +5347,7 @@
   "files": [
    {
     "path": "skarbimierzyce/pozostale-adresy.ics",
+    "name": "Odpady pozostałe adresy (Skarbimierzyce)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4975,6 +5361,7 @@
   "files": [
    {
     "path": "skarbimierzyce/wiosenna.ics",
+    "name": "Odpady Wiosenna (Skarbimierzyce)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -4988,6 +5375,7 @@
   "files": [
    {
     "path": "slawoszewo/bursztynowa.ics",
+    "name": "Odpady Bursztynowa (Sławoszewo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5001,6 +5389,7 @@
   "files": [
    {
     "path": "slawoszewo/cicha.ics",
+    "name": "Odpady Cicha (Sławoszewo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5014,6 +5403,7 @@
   "files": [
    {
     "path": "slawoszewo/gronowa.ics",
+    "name": "Odpady Gronowa (Sławoszewo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5027,6 +5417,7 @@
   "files": [
    {
     "path": "slawoszewo/heleny.ics",
+    "name": "Odpady Heleny (Sławoszewo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5040,6 +5431,7 @@
   "files": [
    {
     "path": "slawoszewo/krysztalowa.ics",
+    "name": "Odpady Kryształowa (Sławoszewo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5053,6 +5445,7 @@
   "files": [
    {
     "path": "slawoszewo/opalowa.ics",
+    "name": "Odpady Opalowa (Sławoszewo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5066,6 +5459,7 @@
   "files": [
    {
     "path": "slawoszewo/rubinowa.ics",
+    "name": "Odpady Rubinowa (Sławoszewo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5079,6 +5473,7 @@
   "files": [
    {
     "path": "slawoszewo/stergiosa.ics",
+    "name": "Odpady Stergiosa (Sławoszewo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5092,6 +5487,7 @@
   "files": [
    {
     "path": "slawoszewo/szmaragdowa.ics",
+    "name": "Odpady Szmaragdowa (Sławoszewo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5105,6 +5501,7 @@
   "files": [
    {
     "path": "slawoszewo/zlota.ics",
+    "name": "Odpady Złota (Sławoszewo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5118,6 +5515,7 @@
   "files": [
    {
     "path": "stolec/pozostale-adresy.ics",
+    "name": "Odpady pozostałe adresy (Stolec)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5131,6 +5529,7 @@
   "files": [
    {
     "path": "wawelnica/kwitnacej-wisni.ics",
+    "name": "Odpady Kwitnącej Wiśni (Wąwelnica)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5144,6 +5543,7 @@
   "files": [
    {
     "path": "wawelnica/magiczna.ics",
+    "name": "Odpady Magiczna (Wąwelnica)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5157,6 +5557,7 @@
   "files": [
    {
     "path": "wawelnica/malwiny.ics",
+    "name": "Odpady Malwiny (Wąwelnica)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5170,6 +5571,7 @@
   "files": [
    {
     "path": "wawelnica/ognista.ics",
+    "name": "Odpady Ognista (Wąwelnica)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5183,6 +5585,7 @@
   "files": [
    {
     "path": "wawelnica/polnych-kwiatow.ics",
+    "name": "Odpady Polnych Kwiatów (Wąwelnica)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5196,6 +5599,7 @@
   "files": [
    {
     "path": "wawelnica/pozostale-adresy.ics",
+    "name": "Odpady pozostałe adresy (Wąwelnica)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5209,6 +5613,7 @@
   "files": [
    {
     "path": "wawelnica/rodzinna.ics",
+    "name": "Odpady Rodzinna (Wąwelnica)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5222,6 +5627,7 @@
   "files": [
    {
     "path": "wawelnica/wiosenny-sad.ics",
+    "name": "Odpady Wiosenny Sad (Wąwelnica)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5235,6 +5641,7 @@
   "files": [
    {
     "path": "wolczkowo/agawy.ics",
+    "name": "Odpady Agawy (Wołczkowo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5248,6 +5655,7 @@
   "files": [
    {
     "path": "wolczkowo/agrestowa.ics",
+    "name": "Odpady Agrestowa (Wołczkowo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5261,6 +5669,7 @@
   "files": [
    {
     "path": "wolczkowo/arbuzowa.ics",
+    "name": "Odpady Arbuzowa (Wołczkowo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5274,6 +5683,7 @@
   "files": [
    {
     "path": "wolczkowo/astrowa.ics",
+    "name": "Odpady Astrowa (Wołczkowo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5287,6 +5697,7 @@
   "files": [
    {
     "path": "wolczkowo/babiego-lata.ics",
+    "name": "Odpady Babiego Lata (Wołczkowo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5300,6 +5711,7 @@
   "files": [
    {
     "path": "wolczkowo/cytrynowa.ics",
+    "name": "Odpady Cytrynowa (Wołczkowo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5313,6 +5725,7 @@
   "files": [
    {
     "path": "wolczkowo/czeresniowa.ics",
+    "name": "Odpady Czereśniowa (Wołczkowo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5326,6 +5739,7 @@
   "files": [
    {
     "path": "wolczkowo/dzialkowa.ics",
+    "name": "Odpady Działkowa (Wołczkowo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5339,6 +5753,7 @@
   "files": [
    {
     "path": "wolczkowo/forsycji.ics",
+    "name": "Odpady Forsycji (Wołczkowo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5352,6 +5767,7 @@
   "files": [
    {
     "path": "wolczkowo/groszkowa.ics",
+    "name": "Odpady Groszkowa (Wołczkowo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5365,6 +5781,7 @@
   "files": [
    {
     "path": "wolczkowo/gruszkowa.ics",
+    "name": "Odpady Gruszkowa (Wołczkowo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5378,6 +5795,7 @@
   "files": [
    {
     "path": "wolczkowo/jabloniowa.ics",
+    "name": "Odpady Jabłoniowa (Wołczkowo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5391,6 +5809,7 @@
   "files": [
    {
     "path": "wolczkowo/jasna.ics",
+    "name": "Odpady Jasna (Wołczkowo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5404,6 +5823,7 @@
   "files": [
    {
     "path": "wolczkowo/jesienna.ics",
+    "name": "Odpady Jesienna (Wołczkowo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5417,6 +5837,7 @@
   "files": [
    {
     "path": "wolczkowo/jutrzenki.ics",
+    "name": "Odpady Jutrzenki (Wołczkowo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5430,6 +5851,7 @@
   "files": [
    {
     "path": "wolczkowo/kalinowa.ics",
+    "name": "Odpady Kalinowa (Wołczkowo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5443,6 +5865,7 @@
   "files": [
    {
     "path": "wolczkowo/krotka.ics",
+    "name": "Odpady Krótka (Wołczkowo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5456,6 +5879,7 @@
   "files": [
    {
     "path": "wolczkowo/kwiatowa.ics",
+    "name": "Odpady Kwiatowa (Wołczkowo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5469,6 +5893,7 @@
   "files": [
    {
     "path": "wolczkowo/lakowa.ics",
+    "name": "Odpady Łąkowa (Wołczkowo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5482,6 +5907,7 @@
   "files": [
    {
     "path": "wolczkowo/lanowa.ics",
+    "name": "Odpady Łanowa (Wołczkowo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5495,6 +5921,7 @@
   "files": [
    {
     "path": "wolczkowo/lesna.ics",
+    "name": "Odpady Leśna (Wołczkowo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5508,6 +5935,7 @@
   "files": [
    {
     "path": "wolczkowo/lesnych-jagod.ics",
+    "name": "Odpady Leśnych Jagód (Wołczkowo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5521,6 +5949,7 @@
   "files": [
    {
     "path": "wolczkowo/letnia.ics",
+    "name": "Odpady Letnia (Wołczkowo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5534,6 +5963,7 @@
   "files": [
    {
     "path": "wolczkowo/liliowa.ics",
+    "name": "Odpady Liliowa (Wołczkowo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5547,12 +5977,14 @@
   "files": [
    {
     "path": "wolczkowo/lipowa/1-133_wyjatki-2-8-10-12-14-16-18-20-22-24-26-28-36-38-40-44-46-48-50-52-54-57-58-59-61-62-63-64-66-68-73-74-75-76-82-84-86-90-92-94-96-98-100-104-106-108-110-114-116-118-120-126-128-130-132.ics",
+    "name": "Odpady Lipowa 1-133 z wyjątkami (Wołczkowo)",
     "from": "1",
     "to": "133",
     "exceptions": "2;8;10;12;14;16;18;20;22;24;26;28;36;38;40;44;46;48;50;52;54;57;58;59;61;62;63;64;66;68;73;74;75;76;82;84;86;90;92;94;96;98;100;104;106;108;110;114;116;118;120;126;128;130;132"
    },
    {
     "path": "wolczkowo/lipowa/2-134_wyjatki-3-5-7-9-11-13-15-17-19-21-23-25-27-29-33-35-37-39-41-45-49-51-53-55.ics",
+    "name": "Odpady Lipowa 2-134 z wyjątkami (Wołczkowo)",
     "from": "2",
     "to": "134",
     "exceptions": "3;5;7;9;11;13;15;17;19;21;23;25;27;29;33;35;37;39;41;45;49;51;53;55"
@@ -5566,6 +5998,7 @@
   "files": [
    {
     "path": "wolczkowo/macierzanki.ics",
+    "name": "Odpady Macierzanki (Wołczkowo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5579,6 +6012,7 @@
   "files": [
    {
     "path": "wolczkowo/magnolii.ics",
+    "name": "Odpady Magnolii (Wołczkowo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5592,6 +6026,7 @@
   "files": [
    {
     "path": "wolczkowo/majowa.ics",
+    "name": "Odpady Majowa (Wołczkowo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5605,6 +6040,7 @@
   "files": [
    {
     "path": "wolczkowo/malinowa.ics",
+    "name": "Odpady Malinowa (Wołczkowo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5618,6 +6054,7 @@
   "files": [
    {
     "path": "wolczkowo/mandarynkowa.ics",
+    "name": "Odpady Mandarynkowa (Wołczkowo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5631,6 +6068,7 @@
   "files": [
    {
     "path": "wolczkowo/morelowa.ics",
+    "name": "Odpady Morelowa (Wołczkowo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5644,6 +6082,7 @@
   "files": [
    {
     "path": "wolczkowo/ogrodowa.ics",
+    "name": "Odpady Ogrodowa (Wołczkowo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5657,6 +6096,7 @@
   "files": [
    {
     "path": "wolczkowo/owocowa.ics",
+    "name": "Odpady Owocowa (Wołczkowo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5670,6 +6110,7 @@
   "files": [
    {
     "path": "wolczkowo/piaskowa.ics",
+    "name": "Odpady Piaskowa (Wołczkowo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5683,6 +6124,7 @@
   "files": [
    {
     "path": "wolczkowo/pistacjowa.ics",
+    "name": "Odpady Pistacjowa (Wołczkowo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5696,6 +6138,7 @@
   "files": [
    {
     "path": "wolczkowo/pogodna.ics",
+    "name": "Odpady Pogodna (Wołczkowo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5709,6 +6152,7 @@
   "files": [
    {
     "path": "wolczkowo/polarna.ics",
+    "name": "Odpady Polarna (Wołczkowo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5722,6 +6166,7 @@
   "files": [
    {
     "path": "wolczkowo/porzeczkowa.ics",
+    "name": "Odpady Porzeczkowa (Wołczkowo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5735,6 +6180,7 @@
   "files": [
    {
     "path": "wolczkowo/przedwiosnia.ics",
+    "name": "Odpady Przedwiośnia (Wołczkowo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5748,6 +6194,7 @@
   "files": [
    {
     "path": "wolczkowo/rozana.ics",
+    "name": "Odpady Różana (Wołczkowo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5761,6 +6208,7 @@
   "files": [
    {
     "path": "wolczkowo/siewna.ics",
+    "name": "Odpady Siewna (Wołczkowo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5774,6 +6222,7 @@
   "files": [
    {
     "path": "wolczkowo/sloneczna.ics",
+    "name": "Odpady Słoneczna (Wołczkowo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5787,6 +6236,7 @@
   "files": [
    {
     "path": "wolczkowo/slonecznikowa.ics",
+    "name": "Odpady Słonecznikowa (Wołczkowo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5800,6 +6250,7 @@
   "files": [
    {
     "path": "wolczkowo/strumykowa.ics",
+    "name": "Odpady Strumykowa (Wołczkowo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5813,6 +6264,7 @@
   "files": [
    {
     "path": "wolczkowo/szarotki.ics",
+    "name": "Odpady Szarotki (Wołczkowo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5826,6 +6278,7 @@
   "files": [
    {
     "path": "wolczkowo/winogronowa.ics",
+    "name": "Odpady Winogronowa (Wołczkowo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5839,6 +6292,7 @@
   "files": [
    {
     "path": "wolczkowo/wisniowa.ics",
+    "name": "Odpady Wiśniowa (Wołczkowo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5852,6 +6306,7 @@
   "files": [
    {
     "path": "wolczkowo/zielone-wzgorze.ics",
+    "name": "Odpady Zielone Wzgórze (Wołczkowo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
@@ -5865,6 +6320,7 @@
   "files": [
    {
     "path": "wolczkowo/zimowa.ics",
+    "name": "Odpady Zimowa (Wołczkowo)",
     "from": "0",
     "to": "0",
     "exceptions": ""
