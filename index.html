@@ -35,6 +35,9 @@
       .bin::before { content: ""; display: inline-block; width: .7em; height: .7em; margin-right: .6em; border-radius: 2px; background: var(--bin); }
       .url pre { padding-right: 7rem; white-space: pre-wrap; overflow-wrap: anywhere; }
       li pre code { padding: 0; white-space: inherit; background: none; }
+      .add { display: flex; flex-wrap: wrap; gap: .6rem; margin: 1.2rem 0; }
+      .add a { padding: .5rem .9rem; font: 13px/1.5 var(--mono); color: var(--strong); background: var(--surface); border: 1px solid var(--line); border-radius: 5px; }
+      .add a:hover { color: var(--accent); border-color: var(--accent); text-decoration: none; }
       .after-dl { margin-top: 1.4rem; }
       #warning { padding-left: .9rem; border-left: 3px solid var(--accent); }
       @media (max-width: 720px) { .yaml pre { padding-top: 3rem; } }
@@ -93,7 +96,15 @@
 
       <section>
         <h2>Dodaj do swojego kalendarza</h2>
-        <p>Skopiuj adres kalendarza swojej ulicy i wklej go w aplikacji, której używasz. Nowe terminy będą się pojawiać same.</p>
+        <p>Wybierz swój kalendarz i potwierdź dodanie. Nowe terminy będą się pojawiać same.</p>
+        <p id="add-hint">Przyciski pojawią się tutaj, gdy wybierzesz ulicę i numer w wyszukiwarce.</p>
+        <div class="url add" hidden>
+          <a data-add="apple">Apple</a>
+          <a data-add="google">Google</a>
+          <a data-add="outlook">Outlook.com</a>
+          <a data-add="office">Microsoft 365</a>
+        </div>
+        <p>Jeśli przycisk nie zadziała, skopiuj adres kalendarza i dodaj go ręcznie:</p>
         <dl>
           <div><dt>iPhone i iPad</dt><dd>W aplikacji Kalendarz wybierz <strong>Kalendarze → Dodaj kalendarz → Dodaj kalendarz subskrybowany</strong>.</dd></div>
           <div><dt>Mac</dt><dd>W aplikacji Kalendarz wybierz <strong>Plik → Nowa subskrypcja kalendarza</strong>.</dd></div>
@@ -248,7 +259,17 @@ $("numbers").addEventListener("change", event => showFile(event.target.value));
 function setUrl(url) {
   for (const code of document.querySelectorAll("[data-url]")) code.textContent = url;
   for (const box of document.querySelectorAll(".url")) box.hidden = !url;
-  $("url-hint").hidden = Boolean(url);
+  $("url-hint").hidden = $("add-hint").hidden = Boolean(url);
+  const webcal = url.replace(/^https:/, "webcal:");
+  const query = `url=${encodeURIComponent(url)}&name=Odpady`;
+  const links = {
+    apple: webcal,
+    // Google subskrybuje z linku tylko adresy webcal:, nie https:
+    google: `https://calendar.google.com/calendar/render?cid=${encodeURIComponent(webcal)}`,
+    outlook: `https://outlook.live.com/calendar/0/addfromweb?${query}`,
+    office: `https://outlook.office.com/calendar/0/addfromweb?${query}`,
+  };
+  for (const link of document.querySelectorAll("[data-add]")) link.href = links[link.dataset.add];
   $("yaml").textContent = `waste_collection_schedule:
   sources:
     - name: ics
