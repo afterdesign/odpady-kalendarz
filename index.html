@@ -4,9 +4,9 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>odpady-kalendarz | Rafał Malinowski</title>
-    <meta name="description" content="Terminy odbioru odpadów w gminie Dobra (Szczecińska) jako kalendarze ICS do Home Assistant." />
+    <meta name="description" content="Terminy odbioru odpadów w gminie Dobra (Szczecińska) w kalendarzu Google, Apple, Outlook i w Home Assistant." />
     <meta property="og:title" content="odpady-kalendarz" />
-    <meta property="og:description" content="Terminy odbioru odpadów w gminie Dobra (Szczecińska) w Home Assistant." />
+    <meta property="og:description" content="Terminy odbioru odpadów w gminie Dobra (Szczecińska) w Twoim kalendarzu i w Home Assistant." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://malinowski.dev/odpady-kalendarz/" />
     <meta property="og:locale" content="pl_PL" />
@@ -35,6 +35,7 @@
       .bin::before { content: ""; display: inline-block; width: .7em; height: .7em; margin-right: .6em; border-radius: 2px; background: var(--bin); }
       .url pre { padding-right: 7rem; white-space: pre-wrap; overflow-wrap: anywhere; }
       li pre code { padding: 0; white-space: inherit; background: none; }
+      .after-dl { margin-top: 1.4rem; }
       #warning { padding-left: .9rem; border-left: 3px solid var(--accent); }
       @media (max-width: 720px) { .yaml pre { padding-top: 3rem; } }
     </style>
@@ -50,8 +51,8 @@
         <p class="path"><span>~$</span> cat odpady.ics</p>
         <h1>odpady-kalendarz</h1>
         <p>
-          Terminy odbioru odpadów w gminie Dobra (Szczecińska) jako kalendarze do Home Assistant.
-          Znajdź swoją ulicę, skopiuj adres kalendarza i wklej go do integracji.
+          Terminy odbioru odpadów w gminie Dobra (Szczecińska) w Twoim kalendarzu.
+          Znajdź swoją ulicę, skopiuj adres kalendarza i wklej go w telefonie, na komputerze albo w Home Assistant.
         </p>
         <ul class="meta" aria-label="O projekcie">
           <li>Odświeżane co tydzień</li>
@@ -91,9 +92,24 @@
       </section>
 
       <section>
-        <h2>Zainstaluj integrację</h2>
+        <h2>Dodaj do swojego kalendarza</h2>
+        <p>Skopiuj adres kalendarza swojej ulicy i wklej go w aplikacji, której używasz. Nowe terminy będą się pojawiać same.</p>
+        <dl>
+          <div><dt>iPhone i iPad</dt><dd>W aplikacji Kalendarz wybierz <strong>Kalendarze → Dodaj kalendarz → Dodaj kalendarz subskrybowany</strong>.</dd></div>
+          <div><dt>Mac</dt><dd>W aplikacji Kalendarz wybierz <strong>Plik → Nowa subskrypcja kalendarza</strong>.</dd></div>
+          <div><dt>Kalendarz Google</dt><dd>Otwórz <a href="https://calendar.google.com/">calendar.google.com</a> na komputerze. Obok <strong>Inne kalendarze</strong> kliknij <strong>+</strong> i wybierz <strong>Z adresu URL</strong>. W aplikacji na telefonie nie da się tego zrobić, ale dodany kalendarz będzie w niej widoczny.</dd></div>
+          <div><dt>Outlook</dt><dd>Otwórz <a href="https://outlook.live.com/calendar/">kalendarz Outlook</a> w przeglądarce i wybierz <strong>Dodaj kalendarz → Subskrybuj z sieci Web</strong>.</dd></div>
+        </dl>
+        <p class="after-dl">
+          Nie pobieraj pliku i nie importuj go, bo zaimportowane terminy się nie odświeżą.
+          Kalendarz nie zawiera przypomnień. Jeśli ich potrzebujesz, ustaw je w swojej aplikacji.
+        </p>
+      </section>
+
+      <section>
+        <h2>Home Assistant: zainstaluj integrację</h2>
         <p>
-          Kalendarz odczytuje integracja
+          W Home Assistant kalendarz odczytuje integracja
           <a href="https://github.com/mampfes/hacs_waste_collection_schedule">Waste Collection Schedule</a>.
           Jeśli już ją masz, pomiń ten krok.
         </p>
@@ -104,7 +120,7 @@
       </section>
 
       <section>
-        <h2>Dodaj kalendarz przez klikanie</h2>
+        <h2>Home Assistant: dodaj kalendarz przez klikanie</h2>
         <p>Formularz integracji jest po angielsku, więc nazwy pól są tu takie, jakie zobaczysz na ekranie.</p>
         <ol>
           <li><a href="https://my.home-assistant.io/redirect/config_flow_start/?domain=waste_collection_schedule">Dodaj integrację Waste Collection Schedule</a> albo znajdź ją w <strong>Ustawienia → Urządzenia i usługi → Dodaj integrację</strong>.</li>
@@ -119,7 +135,7 @@
       </section>
 
       <section>
-        <h2>Albo dodaj go w YAML</h2>
+        <h2>Home Assistant: albo dodaj go w YAML</h2>
         <p>Wybierz jeden sposób. Jeśli użyjesz obu, terminy się zdublują.</p>
         <ol>
           <li>Dopisz do <code>configuration.yaml</code>. Jeśli masz już sekcję <code>sensor:</code>, dodaj do niej sam wpis z listy.
